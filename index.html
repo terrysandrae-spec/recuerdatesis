@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Las mejores técnicas para recordar tu tesis · Tesis con Sandra</title>
+<meta name="description" content="Recuerda tu tesis sin memorizarla: 10 técnicas para llegar al jurado recordándola de verdad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        turq: '#1B9C9C', turqd: '#127373', dorado: '#F5A623', navy: '#16324F',
+        crema: '#FFF8E7', menta: '#E8F5F3', borde: '#EED9AE'
+      },
+      fontFamily: { titulo: ['"Baloo 2"', 'cursive'], texto: ['Nunito', 'sans-serif'] }
+    }
+  }
+}
+</script>
+<style>
+  body { font-family: 'Nunito', sans-serif; background: #FFF8E7; color: #16324F; -webkit-tap-highlight-color: transparent; }
+  h1, h2, h3, .font-titulo { font-family: 'Baloo 2', cursive; }
+  .tarjeta { background: #fff; border: 1.5px solid #EED9AE; border-radius: 1.25rem; box-shadow: 0 4px 14px rgba(22,50,79,.06); }
+  .num { background: #F5A623; color: #fff; font-family: 'Baloo 2', cursive; font-weight: 800; border-radius: 9999px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .btn { border-radius: 9999px; font-weight: 800; padding: .8rem 1.3rem; transition: transform .12s, box-shadow .12s, background .2s; display: inline-flex; align-items: center; justify-content: center; gap: .4rem; }
+  .btn:active { transform: scale(.97); }
+  .btn-turq { background: #1B9C9C; color: #fff; box-shadow: 0 4px 0 #127373; }
+  .btn-turq:hover { background: #178a8a; }
+  .btn-dorado { background: #F5A623; color: #16324F; box-shadow: 0 4px 0 #d48a12; }
+  .btn-suave { background: #E8F5F3; color: #127373; }
+  .btn-borde { background: #fff; color: #127373; border: 2px solid #1B9C9C; }
+  .chip { border-radius: 9999px; padding: .2rem .7rem; font-size: .75rem; font-weight: 800; display: inline-block; }
+  .campo { width: 100%; border: 1.5px solid #EED9AE; border-radius: .9rem; padding: .7rem .85rem; background: #fff; font-size: .95rem; color: #16324F; outline: none; transition: border .2s, box-shadow .2s; }
+  .campo:focus { border-color: #1B9C9C; box-shadow: 0 0 0 3px rgba(27,156,156,.15); }
+  textarea.campo { resize: vertical; min-height: 4.5rem; }
+  .campo::placeholder { color: #9aa9b6; }
+  /* Fondo animado de bienvenida */
+  .blob { position: absolute; border-radius: 50%; filter: blur(40px); opacity: .45; animation: flotar 14s ease-in-out infinite; z-index: 0; }
+  @keyframes flotar { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(20px,-25px) scale(1.08); } }
+  /* Tarjeta con volteo */
+  .flip { perspective: 1200px; }
+  .flip-in { position: relative; width: 100%; min-height: 290px; transition: transform .6s cubic-bezier(.3,.7,.3,1); transform-style: preserve-3d; }
+  .flip.volteada .flip-in { transform: rotateY(180deg); }
+  .cara { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 1.5rem; padding: 1.5rem; display: flex; flex-direction: column; overflow: auto; }
+  .cara-atras { transform: rotateY(180deg); }
+  .entrar { animation: entrar .35s ease-out; }
+  @keyframes entrar { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .pulso { animation: pulso 2s ease-in-out infinite; }
+  @keyframes pulso { 0%,100% { box-shadow: 0 0 0 0 rgba(245,166,35,.5); } 50% { box-shadow: 0 0 0 10px rgba(245,166,35,0); } }
+  .barra { height: 8px; border-radius: 9999px; background: #E8F5F3; overflow: hidden; }
+  .barra > div { height: 100%; background: #1B9C9C; border-radius: 9999px; transition: width .4s; }
+  .opcion { width: 100%; text-align: left; padding: 1rem 1.1rem; border-radius: 1rem; border: 2px solid #EED9AE; background: #fff; font-weight: 700; transition: all .15s; }
+  .opcion:hover { border-color: #1B9C9C; background: #f4fbfa; }
+  .opcion.sel { border-color: #1B9C9C; background: #E8F5F3; color: #127373; }
+  .icono-op { border: 2px solid transparent; border-radius: .8rem; padding: .3rem; font-size: 1.4rem; line-height: 1; background: #fff; }
+  .icono-op.sel { border-color: #F5A623; background: #FFF8E7; }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  .safe-b { padding-bottom: env(safe-area-inset-bottom); }
+  #print-area { display: none; }
+  @media print {
+    body { background: #fff; }
+    body > *:not(#print-area) { display: none !important; }
+    #print-area { display: block !important; }
+    .corte { break-inside: avoid; }
+    @page { margin: 12mm; }
+  }
+</style>
+</head>
+<body class="min-h-screen">
+
+<div id="app" class="max-w-xl mx-auto min-h-screen pb-40"></div>
+
+<!-- Menú inferior -->
+<nav id="menu" class="hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur border-t border-borde safe-b">
+  <div class="max-w-xl mx-auto grid grid-cols-4 text-center">
+    <button data-ir="inicio" class="nav-btn py-2.5 flex flex-col items-center gap-0.5 text-xs font-extrabold"><span class="text-xl">🏡</span>Inicio</button>
+    <button data-ir="tecnicas" class="nav-btn py-2.5 flex flex-col items-center gap-0.5 text-xs font-extrabold"><span class="text-xl">🧠</span>Técnicas</button>
+    <button data-ir="rutina" class="nav-btn py-2.5 flex flex-col items-center gap-0.5 text-xs font-extrabold"><span class="text-xl">⏱️</span>Mi rutina</button>
+    <button data-ir="tarjetas" class="nav-btn py-2.5 flex flex-col items-center gap-0.5 text-xs font-extrabold"><span class="text-xl">🃏</span>Mis tarjetas</button>
+  </div>
+</nav>
+
+
+<!-- Capas: práctica, rutina guiada, recorrido, ventanas -->
+<div id="capa" class="hidden fixed inset-0 z-50 bg-crema overflow-y-auto"></div>
+<div id="capa2" class="hidden fixed inset-0 z-[60] bg-crema overflow-y-auto"></div>
+<div id="modal" class="hidden fixed inset-0 z-[70] bg-navy/40 flex items-end sm:items-center justify-center p-3"></div>
+<div id="toast" class="hidden fixed left-1/2 -translate-x-1/2 bottom-28 z-[80] bg-navy text-white text-sm font-bold px-4 py-2.5 rounded-full shadow-lg"></div>
+
+<div id="print-area"></div>
+
+<script>
+/* =========================================================
+   CONFIGURACIÓN · Reemplaza los marcadores por tus enlaces
+   ========================================================= */
+const CONFIG = {
+  whatsapp: "https://wa.link/h29vge",     // Botón «Escríbeme por WhatsApp» al final de cada página
+  whatsappNumero: "NUMERO_WHATSAPP",       // Solo números con código de país (ej. 51987654321) para abrir WhatsApp con el mensaje ya escrito
+  fotoSandra: "FOTO_SANDRA",               // URL de tu foto (cuadrada)
+  links: {
+    estudiar: "ENLACE_GUIA_ESTUDIAR_Y_ENTENDER",
+    preguntas100: "ENLACE_GUIA_100_PREGUNTAS",
+    clara: "ENLACE_CLARA",
+    oratoria: "ENLACE_GUIA_ORATORIA",
+    blanco: "ENLACE_GUIA_QUEDARTE_EN_BLANCO",
+    nervios: "ENLACE_GUIA_ELIMINA_LOS_NERVIOS",
+    planificador: "ENLACE_PLANIFICADOR",
+    reto: "ENLACE_RETO_7_DIAS",
+    rutaSese: "ENLACE_RUTA_SESE"
+  }
+};
+
+/* =========================================================
+   CONTENIDO
+   ========================================================= */
+const PARTES = ['Problema', 'Objetivos e hipótesis', 'Marco teórico', 'Metodología', 'Resultados', 'Conclusiones'];
+
+const TESIS_EJEMPLO = {
+  titulo: 'Teletrabajo y productividad laboral en los colaboradores de una empresa de servicios de Lima, 2025',
+  datos: [
+    ['Enfoque', 'Cuantitativo'], ['Tipo', 'Básica'], ['Nivel', 'Correlacional'],
+    ['Diseño', 'No experimental, transversal'], ['Población', '150 colaboradores'],
+    ['Muestra', '108 colaboradores (muestreo probabilístico aleatorio simple)'],
+    ['Instrumento', 'Cuestionario con escala Likert'],
+    ['Validez', 'Juicio de 3 expertos y V de Aiken'],
+    ['Confiabilidad', 'Alfa de Cronbach: 0,89 (teletrabajo) y 0,91 (productividad)'],
+    ['Prueba de normalidad', 'Kolmogorov-Smirnov: los datos no son normales'],
+    ['Resultado', 'Rho de Spearman = 0,58; p = 0,001']
+  ]
+};
+
+const TARJETAS_EJEMPLO = [
+  ['Problema', '¿Cuál es el problema de tu investigación?', 'Muchas empresas de servicios pasaron al teletrabajo sin saber si eso se relaciona con la productividad de sus colaboradores. Por eso me pregunté: ¿cuál es la relación entre el teletrabajo y la productividad laboral en los colaboradores de una empresa de servicios de Lima, 2025?'],
+  ['Problema', '¿Por qué es importante tu investigación?', 'Porque le da a la empresa información real para gestionar mejor el teletrabajo, y porque aporta datos de una empresa de servicios de Lima, donde hay pocos estudios sobre esta relación.'],
+  ['Objetivos e hipótesis', '¿Cuál es tu objetivo general?', 'Determinar la relación entre el teletrabajo y la productividad laboral en los colaboradores de una empresa de servicios de Lima, 2025.'],
+  ['Objetivos e hipótesis', '¿Cuál es tu hipótesis general?', 'Existe relación significativa entre el teletrabajo y la productividad laboral en los colaboradores de una empresa de servicios de Lima, 2025.'],
+  ['Marco teórico', '¿Qué partes tiene tu marco teórico?', 'Tiene tres partes: los antecedentes, que son los estudios previos sobre teletrabajo y productividad; las bases teóricas, que explican cada variable y sus dimensiones; y la definición de términos.'],
+  ['Marco teórico', '¿Cómo entiendes el teletrabajo en tu tesis?', 'Es trabajar fuera del local de la empresa usando tecnologías de información y comunicación. Lo medí en tres dimensiones: condiciones tecnológicas, organización del tiempo y comunicación con el equipo.'],
+  ['Metodología', '¿De qué tipo y nivel es tu investigación?', 'Es de tipo básica, porque busca generar conocimiento sobre la relación entre las variables sin intervenir en la empresa. Y es de nivel correlacional, porque mide el grado de relación entre el teletrabajo y la productividad.'],
+  ['Metodología', '¿Por qué tu diseño es no experimental y transversal?', 'No experimental, porque no manipulé ninguna variable: observé el teletrabajo y la productividad tal como se daban. Y transversal, porque recogí los datos en un solo momento.'],
+  ['Metodología', '¿Cuál es tu población y tu muestra?', 'Mi población fue de 150 colaboradores y mi muestra, de 108. La calculé con la fórmula para poblaciones finitas, con 95 % de confianza y 5 % de error, y elegí a los participantes con muestreo probabilístico aleatorio simple.'],
+  ['Metodología', '¿Qué instrumento usaste?', 'Usé la técnica de la encuesta y, como instrumento, un cuestionario con escala Likert para cada variable: uno para teletrabajo y otro para productividad laboral.'],
+  ['Metodología', '¿Cómo validaste tu instrumento?', 'Lo validé con juicio de expertos: tres especialistas revisaron que cada pregunta mida lo que tiene que medir, y lo cuantifiqué con la V de Aiken.'],
+  ['Metodología', '¿Cómo sabes que tu instrumento es confiable?', 'Con el alfa de Cronbach, que me dio 0,89 en teletrabajo y 0,91 en productividad. Eso significa que mi cuestionario mide de forma consistente. Ojo: la confiabilidad es distinta de la validez.'],
+  ['Resultados', '¿Por qué usaste Rho de Spearman?', 'Porque la prueba de normalidad de Kolmogorov-Smirnov, que corresponde a muestras mayores de 50, mostró que mis datos no tenían distribución normal. Por eso usé una prueba no paramétrica: Rho de Spearman.'],
+  ['Resultados', '¿Cuál fue tu resultado principal?', 'Encontré una relación positiva moderada y significativa entre el teletrabajo y la productividad laboral: Rho = 0,58 con p = 0,001, que es menor que 0,05. Por eso acepto mi hipótesis de investigación.'],
+  ['Conclusiones', '¿Tu estudio demuestra que el teletrabajo causa mayor productividad?', 'No. Mi estudio es correlacional: muestra que ambas variables se relacionan, no que una cause a la otra. Lo que concluyo es que, cuando el teletrabajo se gestiona mejor, se observa mayor productividad.']
+];
+
+const TECNICAS = [
+  { n: 1, nombre: 'Pregúntate, no releas', tecnico: 'Práctica de recuperación', icono: '🔑', para: 'Recordar tus respuestas frente al jurado',
+    analogia: 'Cuando buscas tus llaves todos los días en el mismo lugar, cada vez las encuentras más rápido, ¿no? Tu memoria funciona igual: cada vez que sacas una respuesta de tu cabeza, el camino se hace más corto.',
+    porque: 'Recordar sin mirar fortalece la memoria mucho más que releer. Releer te da la sensación de que ya lo sabes, porque el texto te resulta familiar… pero frente al jurado no tienes el texto.',
+    pasos: ['Lee una parte de tu tesis una sola vez.', 'Ciérrala.', 'Responde en voz alta una pregunta sobre esa parte.', 'Recién ahí revisa qué te faltó.', 'Cambia el orden de las preguntas cada día, mezclando partes.'],
+    ejemplo: 'En lugar de releer la metodología, te preguntas: <b>«¿Por qué mi diseño es no experimental?»</b> y respondes sin mirar: <i>«Porque no manipulé ninguna variable: observé el teletrabajo y la productividad tal como se daban, en un solo momento».</i>',
+    error: 'Voltear la tarjeta antes de intentar responder. Aunque no estés segura o seguro, primero intenta: ese esfuerzo es justo lo que hace que lo recuerdes.',
+    reco: 'preguntas' },
+  { n: 2, nombre: 'Poquito y seguido', tecnico: 'Repaso espaciado', icono: '🌱', para: 'Que no se te olvide con los días',
+    analogia: 'Una planta no crece si le echas un balde de agua el domingo y nada el resto de la semana. Crece con un poquito de agua cada día. ¿Ves? Tu memoria es igual.',
+    porque: 'Repasar en días distintos, dejando espacio entre un repaso y otro, hace que lo aprendido dure mucho más que estudiarlo todo de golpe.',
+    pasos: ['Divide tu tesis en partes: problema, objetivos, marco teórico, metodología, resultados y conclusiones.', 'Repasa cada parte el día 1, el día 2, el día 4 y el día 7.', 'Las tarjetas que marcaste «Aún no» vuelven al día siguiente.', 'Dale 20 minutos cada día, mejor si es a la misma hora.'],
+    ejemplo: '20 minutos al día durante 10 días rinden más que 4 horas la noche anterior. ¡Y hasta son menos horas! La diferencia es que, repartidas, se quedan contigo.',
+    error: 'Dejar todo para el fin de semana.',
+    reco: null },
+  { n: 3, nombre: 'Explícalo simple', tecnico: 'Técnica Feynman', icono: '🧒', para: 'Detectar lo que aún no entiendes',
+    analogia: 'Si puedes explicárselo a un niño de 12 años, es porque lo entiendes de verdad.',
+    porque: 'Explicar con tus propias palabras te obliga a entender. Donde te trabas, ahí está justo lo que aún no dominas.',
+    pasos: ['Elige un concepto de tu tesis.', 'Explícalo en voz alta como si fuera para alguien que no sabe nada del tema.', 'Marca dónde te trabaste.', 'Vuelve a tu tesis solo a esa parte.', 'Explícalo otra vez, más simple.'],
+    ejemplo: '<i>«La confiabilidad es que mi cuestionario mide siempre igual, como una balanza que te da el mismo peso cada vez que te subes. La medí con el alfa de Cronbach. La validez es otra cosa: que mida lo que tiene que medir, y la revisaron tres expertos.»</i>',
+    error: 'Repetir la definición del libro sin entenderla.',
+    reco: 'entender' },
+  { n: 4, nombre: 'Cuéntala como historia', tecnico: 'Hilo conductor', icono: '🎬', para: 'Recordar tu tesis completa y conectada',
+    analogia: 'Si te cuentan solo escenas sueltas de una película, no la entiendes ni la recuerdas. Pero si te cuentan la historia, la recuerdas años después.',
+    porque: 'Recordamos mejor lo que está conectado: una parte jala a la otra. Si memorizas cada parte por separado, cuando se te va una, se te va todo.',
+    pasos: ['Escribe tu tesis en 5 frases, una por cada momento.', 'Únelas con conectores: «vi un problema… por eso me pregunté… para responder, hice… encontré… y por eso concluyo…».', 'Cuéntala en voz alta, sin leer, en menos de 2 minutos.', 'Si te trabas, mira solo la frase que falta y vuelve a empezar.'],
+    ejemplo: '<i>«Vi que muchas empresas pasaron al teletrabajo sin saber si afectaba la productividad. Por eso me pregunté cuál era la relación entre ambas. Para responder, apliqué un cuestionario a 108 colaboradores. Encontré una relación positiva y significativa, y por eso concluyo que gestionar bien el teletrabajo se relaciona con mayor productividad.»</i>',
+    error: 'Contar las partes sin decir cómo se conectan.',
+    reco: 'entender' },
+  { n: 5, nombre: 'Agrupa en bloques', tecnico: 'Agrupación en bloques', icono: '🧩', para: 'Recordar cifras, dimensiones y listas',
+    analogia: 'Nadie recuerda un celular como 987654321. Lo recuerdas como 987 654 321. ¿Ves? Tres bloques son más fáciles que nueve números.',
+    porque: 'Tu memoria de corto plazo maneja pocas cosas a la vez. Si las agrupas en bloques con sentido, puedes recordar más.',
+    pasos: ['Junta tus cifras clave en un solo bloque: población, muestra y resultado.', 'Agrupa tus dimensiones y objetivos de 3 en 3, y ponle un nombre a cada bloque.', 'Une cada cifra a algo tuyo: el número de tu casa, un cumpleaños, tu número de la suerte.', 'Repite el bloque completo, no los números sueltos.'],
+    ejemplo: 'Las cifras clave de la tesis de ejemplo, en un solo bloque: <b>«150 · 108 · 0,58»</b> (población, muestra y Rho). Un truco: <i>«108, como el número de mi casa»</i>. Y las dimensiones de productividad con nombre propio: <b>«las 3 E»</b>, eficiencia, eficacia y efectividad.',
+    error: 'Intentar recordar listas largas sin ningún orden.',
+    reco: null },
+  { n: 6, nombre: 'El recorrido por tu casa', tecnico: 'Método de los lugares', icono: '🏠', para: 'Recordar el orden de tu exposición',
+    analogia: 'Imagina que caminas por tu casa: la puerta, la sala, el comedor, la cocina, tu cuarto. Nunca te pierdes, ¿no? Si dejas cada parte de tu exposición en un lugar, recordarás el orden solo con caminar.',
+    porque: 'Tu cerebro recuerda muy bien los lugares. Asociar tus ideas a un recorrido que conoces te ayuda a recordarlas en orden.',
+    pasos: ['Elige 7 lugares de tu casa, en el orden en que los recorres.', 'Deja una parte de tu exposición en cada lugar, con una imagen.', 'Recorre mentalmente tu casa mientras ensayas.'],
+    ejemplo: '🚪 Puerta = título · 🛋️ Sala = el problema (una laptop en el sofá, por el teletrabajo) · 🍽️ Comedor = objetivos · 🍳 Cocina = metodología (una receta: el cuestionario) · 🛏️ Cuarto = resultados · 🛁 Baño = conclusiones · 🌳 Jardín = recomendaciones.',
+    error: 'Usar lugares que no conoces bien.',
+    reco: null },
+  { n: 7, nombre: 'Pregúntate ¿por qué?', tecnico: 'Elaboración', icono: '❓', para: 'Defender cada decisión metodológica',
+    analogia: 'Los niños preguntan «¿por qué?» a todo, y así aprenden el mundo. Sé ese niño con tu tesis.',
+    porque: 'Cuando conectas un dato con su razón, lo recuerdas mejor. Y además ya estás lista o listo para la repregunta del jurado.',
+    pasos: ['Haz una lista de las decisiones de tu tesis: tipo, diseño, muestra, instrumento, prueba estadística.', 'A cada una pregúntale «¿por qué?».', 'A tu respuesta, vuelve a preguntarle «¿y por qué?».', 'Si en el segundo porqué te quedas sin respuesta, ahí tienes tu tarea de hoy.'],
+    ejemplo: '<b>«¿Por qué Rho de Spearman?»</b> <i>Porque mis datos no eran normales.</i> <b>«¿Y por qué lo sabes?»</b> <i>Porque la prueba de Kolmogorov-Smirnov lo mostró.</i>',
+    error: 'Saber el qué sin saber el porqué.',
+    reco: null },
+  { n: 8, nombre: 'Imagen + palabra', tecnico: 'Doble codificación', icono: '🖼️', para: 'Recordar con tus diapositivas',
+    analogia: 'Una receta con fotos se recuerda mejor que una receta solo con texto.',
+    porque: 'Cuando una idea tiene palabra e imagen, tienes dos caminos para recordarla.',
+    pasos: ['Dibuja un esquema simple por cada parte de tu tesis.', 'Llévalo a tus diapositivas: una idea, una imagen, pocas palabras.', 'Ensaya mirando la imagen, no leyendo: tus diapositivas se vuelven tu ayuda memoria.'],
+    ejemplo: 'Para los resultados: dos flechas que suben juntas ↗↗ con <b>«Rho = 0,58»</b> al lado. Te recuerda «relación positiva» sin tener que leer.',
+    error: 'Diapositivas llenas de texto que terminas leyendo.',
+    reco: 'diapositivas' },
+  { n: 9, nombre: 'Practica como será el día', tecnico: 'Aprendizaje en contexto', icono: '🎤', para: 'Que lo recuerdes también en la sala',
+    analogia: 'Ningún corredor estrena zapatillas el día de la carrera.',
+    porque: 'Recordamos mejor en condiciones parecidas a las que usamos al practicar. Si siempre practicas sentada o sentado leyendo, de pie frente a un jurado te cuesta más.',
+    pasos: ['Practica de pie y en voz alta.', 'Usa tus diapositivas y el tiempo exacto que te dan.', 'Ponte la ropa que usarás ese día.', 'Si puedes, pide a alguien que haga de jurado y te haga preguntas.'],
+    ejemplo: 'Tu ensayo general, 3 días antes, con todo como será ese día: la ropa, las diapositivas, el cronómetro y alguien que te pregunte.',
+    error: 'Practicar solo mentalmente, sentada o sentado en la cama.',
+    reco: 'oratoria' },
+  { n: 10, nombre: 'Duerme para recordar', tecnico: 'Consolidación durante el sueño', icono: '🌙', para: 'Que lo practicado se quede',
+    analogia: 'Dormir es darle «guardar» al archivo. Si apagas la computadora sin guardar, pierdes lo que hiciste.',
+    porque: 'Mientras duermes, tu cerebro ordena y fija lo que practicaste en el día. Desvelarte estudiando te quita justo ese paso, y un cerebro cansado se queda en blanco más fácil.',
+    pasos: ['Practica de día o temprano en la noche.', 'Duerme de 7 a 8 horas.', 'El día antes de sustentar, haz solo un repaso ligero.'],
+    ejemplo: '«La última semana se entrena menos», como hacen los maratonistas: llegan descansados a la carrera, no agotados.',
+    error: 'Amanecerte la noche anterior leyendo la tesis entera.',
+    reco: 'blanco' }
+];
+
+const TEST = [
+  { p: '¿Cómo repasas tu tesis?', o: ['La leo varias veces', 'Subrayo y resumo', 'Me hago preguntas'] },
+  { p: '¿Cuándo estudias?', o: ['Todo en uno o dos días largos', 'Un poco cada día'] },
+  { p: '¿Puedes explicar tu tesis sin leer?', o: ['Sí, de principio a fin', 'Solo algunas partes', 'No'] },
+  { p: '¿Te cuesta recordar el orden de tu exposición o las cifras?', o: ['El orden', 'Las cifras', 'Las dos', 'Ninguna'] },
+  { p: '¿Cuántas horas duermes antes de un examen?', o: ['7 u 8', 'Menos de 6', 'Me desvelo estudiando'] }
+];
+
+const RAZONES = {
+  1: 'Hoy repasas leyendo, y releer da la sensación de que ya lo sabes. Te toca sacar las respuestas de tu cabeza.',
+  2: 'Estudias todo de golpe, y así se olvida más rápido. Poquito cada día rinde más.',
+  3: 'Te ayuda a encontrar justo las partes que aún no entiendes.',
+  4: 'Aún no puedes contar tu tesis completa sin leer. Cuando la conectas, una parte jala a la otra.',
+  5: 'Las cifras se te escapan. En bloques, se quedan.',
+  6: 'Te cuesta el orden de tu exposición. Con tu casa, el orden viene solo.',
+  7: 'Ya estudias con preguntas: ahora llévalas un paso más con el porqué de cada decisión.',
+  10: 'Duermes poco antes de un examen, y es el sueño el que guarda lo que estudiaste.'
+};
+
+const RECOS = {
+  entender: { t: '¿Aún te cuesta explicar tu tesis?', d: 'Primero entiéndela, luego recuérdala. Te acompañamos.', items: [
+    { l: 'Guía «Cómo estudiar y entender tu tesis para tu sustentación»', href: 'estudiar' },
+    { l: 'Sesión personalizada', wa: 'Hola, vengo de la guía Técnicas para recordar tu tesis y quiero una sesión personalizada para entender mi tesis' } ] },
+  preguntas: { t: '¿Quieres más preguntas para practicar?', d: 'Practica con las preguntas que más hace el jurado.', items: [
+    { l: 'Guía «100 preguntas populares en la sustentación»', href: 'preguntas100' },
+    { l: 'CLARA, tu entrenadora interactiva', href: 'clara' },
+    { l: 'Balotario personalizado', wa: 'Hola, vengo de la guía Técnicas para recordar tu tesis y quiero mi balotario personalizado' } ] },
+  diapositivas: { t: '¿Quieres diapositivas que te ayuden a recordar?', d: 'Una idea, una imagen, pocas palabras, hechas para tu tesis.', items: [
+    { l: 'Diapositivas personalizadas', wa: 'Hola, vengo de la guía Técnicas para recordar tu tesis y quiero mis diapositivas personalizadas' } ] },
+  oratoria: { t: '¿Quieres exponer con más seguridad?', d: 'Practica con alguien que te pregunte como el jurado.', items: [
+    { l: 'Guía «Las mejores técnicas de oratoria»', href: 'oratoria' },
+    { l: 'Sesión personalizada con simulacro', wa: 'Hola, vengo de la guía Técnicas para recordar tu tesis y quiero una sesión personalizada con simulacro' } ] },
+  blanco: { t: '¿Te da miedo que en el momento se te vaya la mente?', d: 'Hay qué hacer en ese momento, y se puede practicar.', items: [
+    { l: 'Guía «Cómo evitar quedarte en blanco en tu sustentación»', href: 'blanco' },
+    { l: 'Guía «Elimina los nervios en tu sustentación»', href: 'nervios' } ] },
+  rutina: { t: '¿Quieres organizar toda tu preparación?', d: 'Recordar es una parte. Te acompañamos en todo el camino.', items: [
+    { l: 'Planificador para una sustentación exitosa', href: 'planificador' },
+    { l: 'Reto 7 días para una sustentación exitosa', href: 'reto' },
+    { l: 'Ruta SESE', href: 'rutaSese' } ] }
+};
+
+const PALABRAS_DIFICILES = [
+  ['correlacional', 'veo si dos cosas se mueven juntas'],
+  ['transversal', 'recogí los datos en un solo momento'],
+  ['no experimental', 'no cambié nada, solo observé'],
+  ['poblacion', 'todos los que podían participar'],
+  ['muestra', 'el grupo que sí respondió'],
+  ['confiabilidad', 'mide siempre igual'],
+  ['validez', 'mide lo que tiene que medir'],
+  ['significativ', 'no fue por casualidad'],
+  ['variable', 'lo que estudio y mido'],
+  ['dimension', 'una parte de la variable'],
+  ['hipotesis', 'lo que pensaba que iba a encontrar'],
+  ['instrumento', 'la herramienta con la que recogí los datos'],
+  ['operacionaliz', 'cómo convertí la variable en preguntas'],
+  ['parametric', 'según cómo se reparten mis datos']
+];
+
+const LUGARES = [
+  ['🚪', 'Puerta', 'Título', 'Un letrero con el nombre de mi tesis'],
+  ['🛋️', 'Sala', 'El problema', 'Una laptop en el sofá'],
+  ['🍽️', 'Comedor', 'Objetivos', 'Una diana en la mesa'],
+  ['🍳', 'Cocina', 'Metodología', 'Una receta: el cuestionario'],
+  ['🛏️', 'Cuarto', 'Resultados', 'Dos flechas que suben juntas'],
+  ['🛁', 'Baño', 'Conclusiones', 'Un espejo: lo que encontré'],
+  ['🌳', 'Jardín', 'Recomendaciones', 'Una planta que sigue creciendo']
+];
+
+const PORQUES = [
+  ['Tipo', '¿Por qué tu investigación es de ese tipo?', 'Ej.: Es básica, porque busco conocer la relación sin intervenir.'],
+  ['Diseño', '¿Por qué elegiste ese diseño?', 'Ej.: No experimental, porque no manipulé ninguna variable.'],
+  ['Muestra', '¿Por qué tu muestra es esa?', 'Ej.: 108, porque la calculé con la fórmula para poblaciones finitas.'],
+  ['Instrumento', '¿Por qué usaste ese instrumento?', 'Ej.: Un cuestionario, porque necesitaba medir la percepción de muchas personas.'],
+  ['Prueba estadística', '¿Por qué usaste esa prueba?', 'Ej.: Rho de Spearman, porque mis datos no eran normales.']
+];
+
+const ESQUEMA_PARTES = ['Problema', 'Objetivos', 'Marco teórico', 'Metodología', 'Resultados', 'Conclusiones', 'Recomendaciones'];
+const ICONOS = ['🔍', '❓', '🎯', '📚', '🧪', '📋', '👥', '📊', '📈', '↗️', '🔗', '✅', '💡', '🌱', '🧭', '⚖️', '🏁', '🗝️'];
+
+const ENSAYO = ['De pie', 'En voz alta', 'Con mis diapositivas', 'Con el tiempo exacto', 'Con la ropa que usaré', 'Frente a alguien que hace de jurado', 'Respondí preguntas al final', 'Sin leer mis notas'];
+
+const RUTINA = [
+  { min: 3, rango: '0 a 3', t: 'Cuenta tu tesis como historia', d: 'En voz alta, recorriendo tu casa: puerta, sala, comedor…', tec: [4, 6] },
+  { min: 10, rango: '3 a 13', t: 'Tus tarjetas, sin mirar y en desorden', d: 'Responde en voz alta y marca «La sabía» o «Aún no».', tec: [1, 7, 2] },
+  { min: 4, rango: '13 a 17', t: 'Tu tarjeta más difícil, explicada simple', d: 'Explícala como a un niño de 12 años, con su cadena de porqués.', tec: [3, 7] },
+  { min: 3, rango: '17 a 20', t: 'Tus cifras y tu esquema', d: 'Repasa tus cifras en su bloque y mira tu esquema.', tec: [5, 8] }
+];
+
+/* =========================================================
+   ESTADO Y GUARDADO
+   ========================================================= */
+const CLAVE = 'recuerdaTuTesis_v1';
+let almacenOk = true;
+function nuevoEstado() {
+  return {
+    test: null, done: {}, ex: {}, dismissed: {}, fecha: '', dormir: '', verEjemplos: true,
+    cards: TARJETAS_EJEMPLO.map((c, i) => ({ id: 'e' + i, parte: c[0], q: c[1], a: c[2], ejemplo: true, step: 0, due: '', last: '', known: null }))
+  };
+}
+function cargar() {
+  try {
+    const raw = localStorage.getItem(CLAVE);
+    if (raw) { const s = JSON.parse(raw); return Object.assign(nuevoEstado(), s); }
+  } catch (e) { almacenOk = false; }
+  return nuevoEstado();
+}
+let S = cargar();
+function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) { almacenOk = false; } }
+
+/* =========================================================
+   UTILIDADES
+   ========================================================= */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+function ymd(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function hoy() { return ymd(new Date()); }
+function sumarDias(str, n) { const [y, m, d] = str.split('-').map(Number); return ymd(new Date(y, m - 1, d + n)); }
+function difDias(a, b) { const [y1, m1, d1] = a.split('-').map(Number), [y2, m2, d2] = b.split('-').map(Number); return Math.round((new Date(y2, m2 - 1, d2) - new Date(y1, m1 - 1, d1)) / 86400000); }
+const DIAS = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'set', 'oct', 'nov', 'dic'];
+function fechaCorta(str) { const [y, m, d] = str.split('-').map(Number); const dt = new Date(y, m - 1, d); return DIAS[dt.getDay()] + ' ' + d + ' ' + MESES[m - 1]; }
+function mmss(s) { s = Math.max(0, Math.round(s)); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
+function ex(k, def = '') { return S.ex[k] ?? def; }
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.remove('hidden'); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.add('hidden'), 2200); }
+function waLink(msg) { return /^\d{8,}$/.test(CONFIG.whatsappNumero) ? 'https://wa.me/' + CONFIG.whatsappNumero + '?text=' + encodeURIComponent(msg) : CONFIG.whatsapp; }
+function marcarHecha(n, silencio) { if (!S.done[n]) { S.done[n] = true; guardar(); if (!silencio) toast('¡Técnica ' + n + ' practicada! ✨'); } }
+
+/* Tarjetas y repaso espaciado */
+function diasFaltan() { return S.fecha ? difDias(hoy(), S.fecha) : null; }
+function modo() { const d = diasFaltan(); if (d === null || d < 0) return null; if (d < 7) return 'corto'; if (d <= 14) return 'medio'; return 'largo'; }
+function tarjetasVisibles() { return S.cards.filter(c => S.verEjemplos || !c.ejemplo); }
+function tocaHoy(c) {
+  const t = hoy(), m = modo();
+  if (!c.last) return true;
+  if (m === 'corto') return c.last < t;
+  if (m === 'medio') return c.due <= t || difDias(c.last, t) >= 2;
+  return c.due <= t;
+}
+function deHoy() { return tarjetasVisibles().filter(tocaHoy); }
+function responder(c, sabia) {
+  const t = hoy(); c.last = t;
+  if (sabia) {
+    c.step = Math.min((c.step || 0) + 1, 4);
+    let iv = [1, 2, 4, 7][c.step - 1];
+    const m = modo(); if (m === 'medio') iv = Math.min(iv, 2); if (m === 'corto') iv = 1;
+    c.due = sumarDias(t, iv); c.known = true;
+  } else { c.step = 0; c.due = sumarDias(t, 1); c.known = false; }
+  guardar();
+}
+const sabidas = () => tarjetasVisibles().filter(c => c.known === true).length;
+function barajar(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+/* Test */
+function calcularTop(resp) {
+  const lista = [];
+  const add = n => { if (!lista.includes(n)) lista.push(n); };
+  if (resp[0] === 0 || resp[0] === 1) add(1);
+  if (resp[2] === 1 || resp[2] === 2) { add(4); add(3); }
+  if (resp[1] === 0) add(2);
+  if (resp[3] === 0 || resp[3] === 2) add(6);
+  if (resp[3] === 1 || resp[3] === 2) add(5);
+  if (resp[4] === 1 || resp[4] === 2) add(10);
+  [4, 1, 7].forEach(add);
+  return { top: lista.slice(0, 3) };
+}
+
+/* =========================================================
+   COMPONENTES
+   ========================================================= */
+function encabezado(titulo, sub, volver) {
+  return `<header class="sticky top-0 z-20 bg-crema/95 backdrop-blur px-4 pt-4 pb-3 flex items-center gap-3">
+    ${volver ? `<button data-ir="${volver}" class="w-10 h-10 rounded-full bg-white border border-borde text-lg font-extrabold text-turqd shrink-0" aria-label="Volver">←</button>` : ''}
+    <div class="min-w-0 flex-1"><h1 class="text-xl font-extrabold leading-tight">${titulo}</h1>${sub ? `<p class="text-xs font-bold text-turqd">${sub}</p>` : ''}</div>
+    <button data-ir="inicio" class="shrink-0 flex items-center gap-1 rounded-full bg-turq text-white text-xs font-extrabold px-3 py-2 shadow-sm" aria-label="Ir al inicio">🏡 Inicio</button>
+  </header>`;
+}
+
+function recoHTML(key) {
+  if (!key || S.dismissed[key]) return '';
+  const r = RECOS[key];
+  return `<div class="tarjeta p-4 mt-5 relative bg-menta/60 entrar" data-reco="${key}">
+    <button data-cerrar-reco="${key}" class="absolute top-2 right-3 text-turqd/70 text-lg font-extrabold" aria-label="Cerrar">×</button>
+    <p class="text-[11px] font-extrabold text-turqd uppercase tracking-wide">Te puede ayudar</p>
+    <p class="font-titulo font-bold text-lg leading-tight pr-6">${r.t}</p>
+    <p class="text-sm mb-2">${r.d}</p>
+    <div class="flex flex-col gap-1.5">${r.items.map(it => `<a target="_blank" rel="noopener" href="${esc(it.wa ? waLink(it.wa) : CONFIG.links[it.href])}" class="text-sm font-extrabold text-turqd underline decoration-dorado decoration-2 underline-offset-4">${it.wa ? '💬 ' : '→ '}${esc(it.l)}</a>`).join('')}</div>
+  </div>`;
+}
+
+function botonWhatsapp() {
+  return `<div class="px-4 mt-10 mb-4 text-center">
+    <p class="text-sm font-bold text-navy/70 mb-2">¿Tienes dudas? Te acompañamos ✨</p>
+    <a href="${esc(CONFIG.whatsapp)}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#25D366] text-white font-extrabold px-5 py-3 rounded-full shadow-md hover:brightness-105 transition">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.7 13.5 3.7 12 3.7 7.4 7.4 3.7 12 3.7s8.3 3.7 8.3 8.3-3.7 8.2-8.3 8.2z"/></svg>
+      Escríbeme por WhatsApp
+    </a>
+  </div>`;
+}
+function avisoGuardado() {
+  return almacenOk ? '' : `<div class="mx-4 mt-2 text-xs font-bold bg-white border border-borde rounded-xl p-2">Tu navegador no deja guardar tu avance aquí. Puedes usar la guía igual, e imprimir tus tarjetas como respaldo.</div>`;
+}
+
+/* =========================================================
+   PANTALLAS
+   ========================================================= */
+function pInicio() {
+  return `<section class="relative overflow-hidden min-h-screen flex flex-col px-5 pt-5 pb-4">
+    <div class="blob w-72 h-72 bg-turq -top-24 -left-24"></div>
+    <div class="blob w-60 h-60 bg-dorado top-[38%] -right-24" style="animation-delay:-5s"></div>
+    <div class="blob w-56 h-56 bg-[#bfe6e0] -bottom-10 -left-10" style="animation-delay:-9s"></div>
+
+    <div class="relative z-10 flex items-center justify-center gap-2">
+      <span class="w-6 h-6 rounded-full bg-turq text-white font-titulo font-extrabold text-sm flex items-center justify-center">S</span>
+      <span class="font-titulo font-bold text-sm text-turqd tracking-wide">Tesis con Sandra</span>
+    </div>
+
+    <div class="relative z-10 text-center mt-6 entrar flex-1 flex flex-col justify-center">
+      <p class="chip bg-dorado text-navy !px-3 !py-1 mx-auto">Guía interactiva · 10 técnicas</p>
+      <h1 class="mt-3 text-[2.35rem] leading-[1] font-extrabold">Las mejores técnicas para <span class="text-turq">recordar tu tesis</span></h1>
+      <p class="mt-3 font-titulo font-semibold text-lg text-navy/80">Recuerda tu tesis sin memorizarla ✨</p>
+
+      <div class="tarjeta mt-6 p-5 text-left relative">
+        <span class="absolute -top-4 left-5 w-8 h-8 rounded-full bg-dorado text-white font-titulo font-extrabold text-2xl flex items-center justify-center leading-none pt-2">“</span>
+        <p class="text-[1.05rem] leading-relaxed"><b>No tienes mala memoria.</b> Lo que pasa es que nadie te enseñó cómo recuerda tu cerebro.</p>
+        <p class="mt-2 text-[1.05rem] leading-relaxed">¿Ves? No es cuestión de leer más, sino de <b class="text-turqd">estudiar distinto</b>.</p>
+      </div>
+
+      <div class="mt-4 grid grid-cols-3 gap-2 text-center">
+        <div class="rounded-2xl bg-white/80 border border-borde py-2.5"><p class="text-xl">🧭</p><p class="text-[11px] font-extrabold leading-tight mt-0.5">Test de<br>5 preguntas</p></div>
+        <div class="rounded-2xl bg-white/80 border border-borde py-2.5"><p class="text-xl">✍️</p><p class="text-[11px] font-extrabold leading-tight mt-0.5">Practicas<br>con tu tesis</p></div>
+        <div class="rounded-2xl bg-white/80 border border-borde py-2.5"><p class="text-xl">⏱️</p><p class="text-[11px] font-extrabold leading-tight mt-0.5">Rutina de<br>20 min</p></div>
+      </div>
+
+      <div class="mt-6 flex flex-col gap-3">
+        <button data-ir="test" class="btn btn-turq text-lg pulso">Hacer mi test ✨</button>
+        <button data-ir="tecnicas" class="btn btn-suave">Ver las 10 técnicas</button>
+      </div>
+      <p class="mt-6 font-titulo font-bold text-turqd leading-snug">«Comprende, no memorices.<br>Lo que entiendes, lo recuerdas.»</p>
+    </div>
+  </section>`;
+}
+
+let testPaso = 0, testResp = [];
+function pTest() {
+  const q = TEST[testPaso];
+  return `${encabezado('¿Cómo estudias hoy?', 'Pregunta ' + (testPaso + 1) + ' de 5', testPaso === 0 ? 'inicio' : null)}
+  <div class="px-4">
+    <div class="barra mb-5"><div style="width:${(testPaso) / 5 * 100}%"></div></div>
+    <div class="entrar" key="${testPaso}">
+      <h2 class="text-2xl font-extrabold leading-tight mb-4">${q.p}</h2>
+      <div class="flex flex-col gap-3">
+        ${q.o.map((o, i) => `<button class="opcion ${testResp[testPaso] === i ? 'sel' : ''}" data-resp="${i}">${o}</button>`).join('')}
+      </div>
+      ${testPaso > 0 ? `<button data-test-atras class="mt-5 text-sm font-extrabold text-turqd">← Pregunta anterior</button>` : ''}
+    </div>
+    <p class="text-xs text-center mt-8 text-navy/60">Responde con sinceridad: no hay respuestas buenas ni malas, solo tu punto de partida.</p>
+  </div>`;
+}
+
+function pResultado() {
+  if (!S.test) return pTest();
+  const { top } = S.test;
+  return `${encabezado('Tus 3 técnicas para empezar', 'Según tu test', 'tecnicas')}
+  <div class="px-4 entrar">
+    <p class="text-[1.05rem] mb-4">Empieza por estas tres. Todas las demás también están disponibles para ti. ✨</p>
+    <div class="flex flex-col gap-3">
+      ${top.map((n, i) => { const t = TECNICAS[n - 1]; return `<button data-ir="tecnica/${n}" class="tarjeta p-4 text-left flex gap-3 items-start hover:border-turq transition">
+        <span class="num w-10 h-10 text-lg">${i + 1}</span>
+        <span class="flex-1"><span class="flex items-center gap-2"><span class="text-2xl">${t.icono}</span><span class="font-titulo font-bold text-lg leading-tight">${t.nombre}</span></span>
+        <span class="block text-sm mt-1">${RAZONES[n] || t.para}</span>
+        <span class="block text-sm font-extrabold text-turqd mt-2">Empezar esta técnica →</span></span>
+      </button>`; }).join('')}
+    </div>
+    <div class="tarjeta p-4 mt-5 bg-menta/50">
+      <p class="text-sm"><b>Recuerda:</b> recordar no es repetir de memoria. Es entender tu tesis tan bien que puedas contarla con tus palabras. Lo que entiendes, lo recuerdas.</p>
+    </div>
+    <div class="mt-5 flex flex-col gap-3">
+      <button data-ir="tecnicas" class="btn btn-turq">Ver las 10 técnicas</button>
+      <button data-rehacer-test class="text-sm font-extrabold text-turqd">Volver a hacer el test</button>
+    </div>
+  </div>`;
+}
+
+function pTecnicas() {
+  const top = S.test ? S.test.top : [];
+  const hechas = Object.keys(S.done).filter(k => S.done[k]).length;
+  return `${encabezado('Las 10 técnicas', 'Recuerda tu tesis sin memorizarla')}
+  ${avisoGuardado()}
+  <div class="px-4">
+    <div class="tarjeta p-4 flex items-center gap-4">
+      <div class="flex-1">
+        <p class="text-sm font-extrabold">Tu avance</p>
+        <div class="barra my-1.5"><div style="width:${hechas * 10}%"></div></div>
+        <p class="text-xs font-bold text-navy/70">${hechas} de 10 técnicas practicadas · ${sabidas()} tarjetas en «La sabía»</p>
+      </div>
+      <span class="text-3xl">${hechas >= 10 ? '🏆' : hechas >= 5 ? '🌟' : '🌱'}</span>
+    </div>
+    ${!S.test ? `<button data-ir="test" class="w-full tarjeta p-4 mt-3 text-left bg-dorado/10 flex items-center gap-3"><span class="text-2xl">🧭</span><span class="flex-1"><b>¿No sabes por cuál empezar?</b><span class="block text-sm">Haz el test de 5 preguntas y te digo tus 3 técnicas.</span></span><span class="font-extrabold text-turqd">→</span></button>` :
+      `<button data-ir="resultado" class="w-full mt-3 text-sm font-extrabold text-turqd text-left">⭐ Ver mis 3 técnicas para empezar</button>`}
+    <div class="grid grid-cols-2 gap-3 mt-4">
+      ${TECNICAS.map(t => `<button data-ir="tecnica/${t.n}" class="tarjeta p-3.5 text-left relative hover:border-turq transition flex flex-col">
+        ${S.done[t.n] ? '<span class="absolute top-2.5 right-2.5 w-6 h-6 rounded-full bg-turq text-white text-xs font-extrabold flex items-center justify-center">✓</span>' : top.includes(t.n) ? '<span class="absolute top-2.5 right-2.5 text-base" title="Para empezar">⭐</span>' : ''}
+        <span class="flex items-center gap-2"><span class="num w-8 h-8">${t.n}</span><span class="text-2xl">${t.icono}</span></span>
+        <span class="font-titulo font-bold text-[1.05rem] leading-tight mt-2">${t.nombre}</span>
+        <span class="text-[11px] font-bold text-navy/55 mt-0.5">${t.tecnico}</span>
+      </button>`).join('')}
+    </div>
+    <details class="tarjeta p-4 mt-4">
+      <summary class="font-extrabold flex items-center gap-2"><span class="chip bg-menta text-turqd">Tesis de ejemplo</span><span class="text-sm">¿Qué tesis usamos en los ejemplos? ▾</span></summary>
+      <p class="font-titulo font-bold mt-3 leading-tight">«${TESIS_EJEMPLO.titulo}»</p>
+      <dl class="mt-2 text-sm grid grid-cols-[auto,1fr] gap-x-3 gap-y-1">${TESIS_EJEMPLO.datos.map(d => `<dt class="font-extrabold text-turqd">${d[0]}</dt><dd>${d[1]}</dd>`).join('')}</dl>
+      <p class="text-xs text-navy/60 mt-2">Sus datos son ilustrativos: úsalos como guía y cámbialos por los de tu tesis.</p>
+    </details>
+  </div>`;
+}
+
+function pTecnica(n) {
+  const t = TECNICAS[n - 1]; if (!t) return pTecnicas();
+  return `${encabezado('Técnica ' + n + ' de 10', t.para, 'tecnicas')}
+  <div class="px-4 entrar">
+    <div class="flex gap-1 mb-4">${TECNICAS.map(x => `<span class="h-1.5 flex-1 rounded-full ${x.n === n ? 'bg-dorado' : S.done[x.n] ? 'bg-turq' : 'bg-borde'}"></span>`).join('')}</div>
+    <div class="flex items-center gap-3">
+      <span class="num w-12 h-12 text-2xl">${n}</span>
+      <div><h2 class="text-[1.7rem] font-extrabold leading-none">${t.icono} ${t.nombre}</h2><p class="text-xs font-bold text-navy/55 mt-1">${t.tecnico}</p></div>
+    </div>
+
+    <div class="tarjeta p-5 mt-5 bg-white relative">
+      <p class="text-[11px] font-extrabold uppercase tracking-wide text-dorado">La imagen</p>
+      <p class="text-[1.12rem] leading-relaxed mt-1 font-semibold">«${t.analogia}»</p>
+    </div>
+
+    <div class="mt-5">
+      <h3 class="font-extrabold text-lg flex items-center gap-2">🧠 Por qué funciona</h3>
+      <p class="mt-1 leading-relaxed">${t.porque}</p>
+    </div>
+
+    <div class="mt-5">
+      <h3 class="font-extrabold text-lg flex items-center gap-2">🛠️ Cómo aplicarla a tu tesis</h3>
+      <ol class="mt-2 flex flex-col gap-2">${t.pasos.map((p, i) => `<li class="flex gap-3 items-start"><span class="num w-7 h-7 text-sm mt-0.5">${i + 1}</span><span class="leading-relaxed">${p}</span></li>`).join('')}</ol>
+    </div>
+
+    <div class="tarjeta p-4 mt-5 bg-menta/50 border-turq/30">
+      <p class="flex items-center gap-2"><span class="chip bg-turq text-white">Tesis de ejemplo</span><span class="text-xs font-bold text-navy/60">Teletrabajo y productividad laboral</span></p>
+      <p class="mt-2 leading-relaxed">${t.ejemplo}</p>
+    </div>
+
+    <div class="mt-6">
+      <h3 class="font-extrabold text-xl flex items-center gap-2">✍️ Practícala ahora</h3>
+      <div class="mt-2">${EJERCICIOS[n]()}</div>
+    </div>
+
+    <div class="mt-5 rounded-2xl p-4 bg-dorado/15 border border-dorado/40">
+      <p class="font-extrabold flex items-center gap-2">⚠️ Error común</p>
+      <p class="mt-1 text-[0.97rem]">${t.error}</p>
+    </div>
+
+    <button data-hecha="${n}" class="btn ${S.done[n] ? 'btn-suave' : 'btn-dorado'} w-full mt-5">${S.done[n] ? '✓ Ya la practiqué' : 'Marcar como practicada ✓'}</button>
+
+    ${recoHTML(t.reco)}
+
+    <div class="flex gap-3 mt-6">
+      ${n > 1 ? `<button data-ir="tecnica/${n - 1}" class="btn btn-borde flex-1">← Anterior</button>` : ''}
+      ${n < 10 ? `<button data-ir="tecnica/${n + 1}" class="btn btn-turq flex-1">Siguiente →</button>` : `<button data-ir="rutina" class="btn btn-turq flex-1">Arma tu rutina →</button>`}
+    </div>
+  </div>`;
+}
+
+/* ---------- Ejercicios ---------- */
+const EJERCICIOS = {
+  1: () => {
+    const n = deHoy().length;
+    return `<div class="tarjeta p-4">
+      <p>Ves la pregunta, respondes <b>en voz alta</b> en 1 minuto, volteas la tarjeta y marcas <b>«La sabía»</b> o <b>«Aún no»</b>.</p>
+      <p class="text-sm mt-2 text-navy/70">Tienes ${tarjetasVisibles().length} tarjetas: ${S.verEjemplos ? '15 de la tesis de ejemplo para guiarte, ' : ''}y puedes crear las tuyas en «Mis tarjetas».</p>
+      <div class="flex flex-col gap-2 mt-3">
+        <button data-practicar="hoy" class="btn btn-turq">🃏 Practicar ${n ? 'las ' + n + ' de hoy' : 'ahora'}</button>
+        <button data-ir="tarjetas" class="btn btn-suave">Crear mis tarjetas</button>
+      </div>
+    </div>`;
+  },
+  2: () => `<div class="tarjeta p-4">
+      <label class="font-extrabold text-sm">¿Cuándo sustentas? 📅</label>
+      <input type="date" data-fecha class="campo mt-1" value="${esc(S.fecha)}" min="${hoy()}">
+      <div id="plan-resumen" class="mt-3">${planResumen()}</div>
+      <button data-ir="rutina" class="btn btn-suave w-full mt-3">Ver mi calendario completo →</button>
+    </div>`,
+  3: () => `<div class="flex flex-col gap-3">
+      <p class="text-sm">Elige 3 conceptos de tu tesis y explícalos como si fuera para alguien de 12 años. Te aviso si se te escapa una palabra difícil. 😉</p>
+      ${[0, 1, 2].map(i => `<div class="tarjeta p-4">
+        <input class="campo font-extrabold" data-ex="t3c${i}" data-vivo="t3" placeholder="Concepto ${i + 1} (ej. ${['mi diseño', 'mi muestra', 'la confiabilidad'][i]})" value="${esc(ex('t3c' + i))}">
+        <textarea class="campo mt-2" data-ex="t3e${i}" data-vivo="t3" placeholder="Explícalo con tus palabras, simple…">${esc(ex('t3e' + i))}</textarea>
+        <div id="det${i}" class="text-sm mt-2">${detector(ex('t3e' + i))}</div>
+      </div>`).join('')}
+      <details class="tarjeta p-4"><summary class="font-extrabold text-sm">📝 Palabras difíciles y cómo decirlas simple ▾</summary>
+        <ul class="mt-2 text-sm flex flex-col gap-1">${PALABRAS_DIFICILES.map(p => `<li><b class="text-turqd">${p[0].replace('poblacion', 'población').replace('significativ', 'significativo').replace('dimension', 'dimensión').replace('hipotesis', 'hipótesis').replace('operacionaliz', 'operacionalizar').replace('parametric', 'paramétrico')}</b> → «${p[1]}»</li>`).join('')}</ul>
+        <p class="text-xs mt-2 text-navy/60">Ojo: frente al jurado sí usarás el término técnico. Esto es para comprobar que lo entiendes; luego dices el término y lo explicas.</p>
+      </details>
+    </div>`,
+  4: () => {
+    const con = ['Vi que…', 'Por eso me pregunté…', 'Para responder, hice…', 'Encontré…', 'Y por eso concluyo…'];
+    const ph = ['muchas empresas pasaron al teletrabajo sin saber si afectaba la productividad', 'cuál era la relación entre el teletrabajo y la productividad', 'un cuestionario a 108 colaboradores', 'una relación positiva y significativa', 'que gestionar bien el teletrabajo se relaciona con mayor productividad'];
+    return `<div class="tarjeta p-4">
+      <p class="font-titulo font-bold text-lg">Mi historia en 5 frases</p>
+      <p class="text-sm mb-3">Completa cada frase con tu tesis. Los conectores ya están puestos.</p>
+      ${con.map((c, i) => `<label class="block mt-2"><span class="text-sm font-extrabold text-turqd">${i + 1}. ${c}</span>
+        <textarea class="campo mt-1" rows="2" data-ex="t4f${i}" data-vivo="t4" placeholder="${ph[i]}">${esc(ex('t4f' + i))}</textarea></label>`).join('')}
+      <button data-ver-historia class="btn btn-turq w-full mt-4">📖 Leer mi historia completa</button>
+      <div id="historia" class="mt-3"></div>
+      <p class="text-xs text-navy/60 mt-2">Ahora cuéntala en voz alta, sin mirar, en menos de 2 minutos.</p>
+    </div>`;
+  },
+  5: () => `<div class="tarjeta p-4">
+      <p class="font-titulo font-bold text-lg">Mis cifras clave</p>
+      <div class="grid grid-cols-2 gap-2 mt-2">
+        ${[['pob', 'Población', '150'], ['mue', 'Muestra', '108'], ['coe', 'Coeficiente', 'Rho = 0,58'], ['pv', 'p valor', '0,001']].map(f => `<label><span class="text-xs font-extrabold text-turqd">${f[1]}</span><input class="campo mt-1" data-ex="t5${f[0]}" data-vivo="t5" placeholder="${f[2]}" value="${esc(ex('t5' + f[0]))}"></label>`).join('')}
+      </div>
+      <label class="block mt-3"><span class="text-xs font-extrabold text-turqd">Mi truco para recordarlas</span>
+      <textarea class="campo mt-1" rows="2" data-ex="t5truco" placeholder="Ej.: 108, como el número de mi casa">${esc(ex('t5truco'))}</textarea></label>
+      <div id="bloque-cifras" class="mt-3">${bloqueCifras()}</div>
+    </div>`,
+  6: () => `<div class="tarjeta p-4">
+      <p class="font-titulo font-bold text-lg">Mi casa de la tesis</p>
+      <p class="text-sm mb-2">Cambia los lugares por los de tu casa, en el orden en que los recorres.</p>
+      ${LUGARES.map((l, i) => `<div class="border-t border-borde/70 pt-3 mt-3 first:border-0 first:pt-0 first:mt-0">
+        <div class="flex items-center gap-2"><span class="text-2xl">${l[0]}</span><input class="campo font-extrabold !py-1.5" data-ex="t6l${i}" placeholder="${l[1]}" value="${esc(ex('t6l' + i))}"></div>
+        <div class="grid grid-cols-2 gap-2 mt-2">
+          <input class="campo text-sm" data-ex="t6p${i}" placeholder="Parte: ${l[2]}" value="${esc(ex('t6p' + i))}">
+          <input class="campo text-sm" data-ex="t6i${i}" placeholder="Imagen: ${l[3]}" value="${esc(ex('t6i' + i))}">
+        </div></div>`).join('')}
+      <div class="flex gap-2 mt-4">
+        <button data-recorrido class="btn btn-turq flex-1">🚶 Hacer el recorrido</button>
+        <button data-imprimir="casa" class="btn btn-suave">🖨️</button>
+      </div>
+    </div>`,
+  7: () => `<div class="flex flex-col gap-3">
+      <p class="text-sm">La cadena de los porqués: a cada decisión, dos «¿por qué?».</p>
+      ${PORQUES.map((p, i) => `<div class="tarjeta p-4">
+        <p class="chip bg-menta text-turqd">${p[0]}</p>
+        <p class="font-extrabold mt-2">${p[1]}</p>
+        <textarea class="campo mt-1" rows="2" data-ex="t7a${i}" placeholder="${p[2]}">${esc(ex('t7a' + i))}</textarea>
+        <p class="font-extrabold mt-2">¿Y por qué?</p>
+        <textarea class="campo mt-1" rows="2" data-ex="t7b${i}" placeholder="Si aquí te quedas sin respuesta, ahí está tu tarea de hoy.">${esc(ex('t7b' + i))}</textarea>
+      </div>`).join('')}
+    </div>`,
+  8: () => `<div class="tarjeta p-4">
+      <p class="font-titulo font-bold text-lg">Mi esquema</p>
+      <p class="text-sm mb-2">Elige un ícono y una palabra para cada parte. Eso es lo que irá en tus diapositivas.</p>
+      ${ESQUEMA_PARTES.map((p, i) => `<div class="border-t border-borde/70 pt-3 mt-3 first:border-0 first:pt-0 first:mt-0">
+        <p class="font-extrabold text-sm">${p}</p>
+        <div class="flex flex-wrap gap-1 mt-1">${ICONOS.map(ic => `<button class="icono-op ${ex('t8i' + i) === ic ? 'sel' : ''}" data-icono="${i}" data-val="${ic}">${ic}</button>`).join('')}</div>
+        <input class="campo mt-2 text-sm" data-ex="t8w${i}" data-vivo="t8" placeholder="Una palabra (ej. ${['¿relación?', 'determinar', 'antecedentes', 'encuesta', 'Rho 0,58', 'se relacionan', 'gestionar'][i]})" value="${esc(ex('t8w' + i))}">
+      </div>`).join('')}
+      <div id="esquema" class="mt-4">${esquemaHTML()}</div>
+    </div>`,
+  9: () => {
+    const meta = ex('t9meta', '15');
+    return `<div class="tarjeta p-4">
+      <p class="font-titulo font-bold text-lg">Mi ensayo como el día</p>
+      <div class="flex flex-col gap-2 mt-2">${ENSAYO.map((e, i) => `<label class="flex items-center gap-3 font-semibold"><input type="checkbox" class="w-5 h-5 accent-[#1B9C9C]" data-check="${i}" ${ex('t9c' + i) ? 'checked' : ''}> ${e}</label>`).join('')}</div>
+      <div class="mt-5 rounded-2xl bg-menta/60 p-4 text-center">
+        <p class="text-sm font-extrabold">⏱️ Cronómetro de tu exposición</p>
+        <label class="text-xs font-bold">Tiempo que te dan: <input type="number" min="1" max="60" class="campo !w-16 !py-1 inline-block text-center" data-ex="t9meta" value="${esc(meta)}"> min</label>
+        <p id="crono" class="font-titulo font-extrabold text-5xl mt-2">${mmss(crono.seg)}</p>
+        <div class="barra mt-2"><div id="crono-barra" style="width:${Math.min(100, crono.seg / (meta * 60) * 100)}%"></div></div>
+        <p id="crono-msg" class="text-sm font-bold mt-1 h-5"></p>
+        <div class="flex gap-2 justify-center mt-2">
+          <button data-crono="toggle" class="btn btn-turq">${crono.on ? 'Pausar' : 'Iniciar'}</button>
+          <button data-crono="reset" class="btn btn-suave">Reiniciar</button>
+        </div>
+      </div>
+    </div>`;
+  },
+  10: () => {
+    const h = S.dormir;
+    return `<div class="tarjeta p-4">
+      <p class="font-titulo font-bold text-lg">Mi hora de dormir 🌙</p>
+      <p class="text-sm">Elige tu hora. Aparecerá en tu rutina para recordártela.</p>
+      <input type="time" class="campo mt-2 text-lg font-extrabold" data-dormir value="${esc(h)}">
+      <div id="dormir-msg" class="mt-3">${dormirMsg()}</div>
+    </div>`;
+  }
+};
+
+function detector(txt) {
+  if (!txt || txt.trim().length < 8) return '';
+  const t = norm(txt);
+  const enc = PALABRAS_DIFICILES.filter(p => t.includes(p[0]));
+  if (!enc.length) return `<p class="font-bold text-turqd">✨ ¡Bien! Lo dijiste con palabras simples.</p>`;
+  return `<p class="font-bold">🔎 Encontré palabras difíciles. Prueba decirlas así:</p><ul class="mt-1">${enc.map(p => `<li>• <b>${p[0]}…</b> → «${p[1]}»</li>`).join('')}</ul>`;
+}
+function bloqueCifras() {
+  const v = ['pob', 'mue', 'coe'].map(k => ex('t5' + k).trim()).filter(Boolean);
+  if (!v.length) return `<p class="text-sm text-navy/60">Completa tus cifras y aquí verás tu bloque.</p>`;
+  return `<div class="rounded-2xl bg-navy text-white p-4 text-center">
+    <p class="text-xs font-bold opacity-80">Tu bloque</p>
+    <p class="font-titulo font-extrabold text-3xl tracking-wide">${v.map(esc).join(' · ')}</p>
+    ${ex('t5pv').trim() ? `<p class="text-sm mt-1">p = ${esc(ex('t5pv'))}</p>` : ''}
+  </div>`;
+}
+function esquemaHTML() {
+  const items = ESQUEMA_PARTES.map((p, i) => ({ p, ic: ex('t8i' + i), w: ex('t8w' + i) })).filter(x => x.ic || x.w);
+  if (!items.length) return '';
+  return `<p class="text-xs font-extrabold text-turqd mb-2">TU ESQUEMA</p><div class="flex flex-wrap gap-2">${items.map(x => `<div class="rounded-xl bg-crema border border-borde px-3 py-2 text-center min-w-[84px]"><div class="text-2xl">${x.ic || '•'}</div><div class="text-[11px] font-extrabold">${esc(x.p)}</div>${x.w ? `<div class="text-xs">${esc(x.w)}</div>` : ''}</div>`).join('')}</div>`;
+}
+function dormirMsg() {
+  if (!S.dormir) return '';
+  const [h, m] = S.dormir.split(':').map(Number);
+  const desp = (h + 8) % 24;
+  return `<div class="rounded-2xl bg-navy text-white p-4">
+    <p class="font-extrabold">Te vas a dormir a las ${esc(S.dormir)} 🌙</p>
+    <p class="text-sm opacity-90 mt-1">Para dormir 8 horas, despiertas a las ${String(desp).padStart(2, '0')}:${String(m).padStart(2, '0')}. Termina de practicar al menos 1 hora antes.</p>
+  </div>`;
+}
+
+/* ---------- Plan y calendario ---------- */
+function planResumen() {
+  const d = diasFaltan();
+  if (d === null) return `<p class="text-sm text-navy/70">Pon tu fecha y armo tu calendario de repaso. ✨</p>`;
+  if (d < 0) return `<p class="text-sm font-bold">Esa fecha ya pasó. Si tienes una nueva, cámbiala aquí.</p>`;
+  if (d === 0) return `<div class="rounded-2xl bg-turq text-white p-4"><p class="font-titulo font-bold text-xl">¡Hoy sustentas! ✨</p><p class="text-sm">Nada de estudiar de cero: cuenta tu historia una vez, mira tus cifras y confía en lo que practicaste.</p></div>`;
+  const planes = {
+    largo: ['Más de 14 días', 'Rutina diaria con repaso espaciado y un ensayo general por semana (al menos 2).'],
+    medio: ['De 7 a 14 días', 'Rutina diaria completa, todas tus tarjetas cada 2 días y 1 ensayo general.'],
+    corto: ['Menos de 7 días', 'Todas tus tarjetas cada día, 1 ensayo general y el día antes solo repaso ligero. Cuida tu sueño. 🌙']
+  };
+  const p = planes[modo()];
+  return `<div class="rounded-2xl bg-navy text-white p-4">
+    <p class="font-titulo font-extrabold text-3xl leading-none">${d} ${d === 1 ? 'día' : 'días'}</p>
+    <p class="text-xs font-bold opacity-80">para tu sustentación · Plan: ${p[0]}</p>
+    <p class="text-sm mt-2">${p[1]}</p>
+  </div>`;
+}
+function calendario() {
+  const d = diasFaltan(); if (d === null || d < 1) return [];
+  const t = hoy(), m = modo(), ens = new Set();
+  if (d >= 3) ens.add(d - 3); else ens.add(0);
+  if (m === 'largo') { for (let k = d - 10; k >= 4; k -= 7) ens.add(k); }
+  const dias = [];
+  for (let i = 0; i <= d; i++) {
+    const f = sumarDias(t, i), faltan = d - i;
+    let tipo, txt;
+    if (faltan === 0) { tipo = 'dia'; txt = '¡Tu sustentación! Solo cuenta tu historia una vez y confía en lo que practicaste. ✨'; }
+    else if (faltan === 1) { tipo = 'ligero'; txt = 'Repaso ligero (15 min): tu historia y tus cifras. Duerme temprano.'; }
+    else if (ens.has(i)) { tipo = 'ensayo'; txt = 'Ensayo general como será el día (técnica 9).'; }
+    else { tipo = 'rutina'; txt = m === 'corto' ? 'Rutina de 20 min · todas tus tarjetas.' : m === 'medio' ? (i % 2 === 0 ? 'Rutina de 20 min · todas tus tarjetas.' : 'Rutina de 20 min · tus tarjetas de hoy y las «Aún no».') : 'Rutina de 20 min · tus tarjetas de hoy.'; }
+    dias.push({ f, i, tipo, txt });
+  }
+  return dias;
+}
+let verTodoCal = false;
+function calendarioHTML() {
+  const dias = calendario(); if (!dias.length) return '';
+  const est = { rutina: ['⏱️', 'bg-white'], ensayo: ['🎤', 'bg-dorado/15 border-dorado/50'], ligero: ['🌙', 'bg-menta'], dia: ['🎓', 'bg-turq text-white border-turq'] };
+  const mostrar = verTodoCal ? dias : dias.slice(0, 10);
+  return `<div class="flex flex-col gap-2 mt-3">${mostrar.map(x => `<div class="rounded-xl border border-borde p-3 flex gap-3 items-start ${est[x.tipo][1]}">
+      <span class="text-xl">${est[x.tipo][0]}</span>
+      <div class="flex-1"><p class="text-xs font-extrabold ${x.tipo === 'dia' ? '' : 'text-turqd'}">${x.i === 0 ? 'Hoy' : x.i === 1 ? 'Mañana' : fechaCorta(x.f)}</p><p class="text-sm font-semibold">${x.txt}</p></div>
+    </div>`).join('')}</div>
+    ${dias.length > 10 ? `<button data-cal-todo class="text-sm font-extrabold text-turqd mt-2">${verTodoCal ? 'Ver menos ▴' : 'Ver los ' + dias.length + ' días ▾'}</button>` : ''}`;
+}
+
+function pRutina() {
+  return `${encabezado('Mi rutina para recordar', 'Las técnicas rinden más juntas')}
+  ${avisoGuardado()}
+  <div class="px-4 entrar">
+    <div class="tarjeta p-5 bg-white">
+      <p class="font-titulo font-extrabold text-2xl leading-tight">20 minutos al día</p>
+      <p class="text-sm">Así combinas las técnicas. ¿Ves? No necesitas horas: necesitas constancia.</p>
+      <div class="mt-4 flex flex-col">
+        ${RUTINA.map((b, i) => `<div class="flex gap-3 ${i < RUTINA.length - 1 ? 'pb-4' : ''} relative">
+          ${i < RUTINA.length - 1 ? '<span class="absolute left-[19px] top-10 bottom-0 w-0.5 bg-borde"></span>' : ''}
+          <span class="num w-10 h-10 text-sm z-10">${b.min}'</span>
+          <div class="flex-1"><p class="text-[11px] font-extrabold text-turqd">Minutos ${b.rango}</p><p class="font-extrabold leading-tight">${b.t}</p><p class="text-sm">${b.d}</p>
+          <p class="mt-1 flex gap-1 flex-wrap">${b.tec.map(n => `<button data-ir="tecnica/${n}" class="chip bg-menta text-turqd">${TECNICAS[n - 1].icono} ${n}</button>`).join('')}</p></div>
+        </div>`).join('')}
+        <div class="flex gap-3 mt-4 rounded-xl bg-navy text-white p-3 items-center">
+          <span class="text-2xl">🌙</span>
+          <div class="flex-1"><p class="font-extrabold">En la noche: duerme de 7 a 8 horas</p><p class="text-sm opacity-90">${S.dormir ? 'Tu hora de dormir: <b>' + esc(S.dormir) + '</b>' : '<button data-ir="tecnica/10" class="underline font-bold">Elige tu hora de dormir</button>'}</p></div>
+        </div>
+      </div>
+      <button data-rutina-guiada class="btn btn-turq w-full mt-5 text-lg">▶ Empezar mi rutina de hoy</button>
+      <p class="text-xs text-center mt-2 text-navy/60">Una vez por semana, y 3 días antes de sustentar, la rutina se cambia por un ensayo general como será el día (técnica 9).</p>
+    </div>
+
+    <div class="tarjeta p-5 mt-4">
+      <p class="font-titulo font-extrabold text-2xl leading-tight">Mi calendario de repaso</p>
+      <label class="font-extrabold text-sm block mt-2">¿Cuándo sustentas? 📅</label>
+      <input type="date" data-fecha class="campo mt-1" value="${esc(S.fecha)}" min="${hoy()}">
+      <div id="plan-resumen" class="mt-3">${planResumen()}</div>
+      <div id="cal">${calendarioHTML()}</div>
+      <p class="text-xs mt-3 text-navy/60">Cada tarjeta vuelve con espacio creciente: al día siguiente, a los 2 días, a los 4 y a la semana. Las «Aún no» vuelven al día siguiente.</p>
+    </div>
+
+    ${recoHTML('rutina')}
+
+    <div class="tarjeta p-4 mt-4">
+      <p class="font-extrabold">Tu avance se guarda en este navegador</p>
+      <p class="text-sm">Si cambias de celular o borras el historial, se pierde. Imprime tus tarjetas como respaldo.</p>
+      <div class="grid grid-cols-2 gap-2 mt-3">
+        <button data-imprimir="tarjetas" class="btn btn-suave text-sm">🖨️ Mis tarjetas</button>
+        <button data-imprimir="casa" class="btn btn-suave text-sm">🖨️ Mi casa</button>
+      </div>
+      <button data-reiniciar class="w-full text-sm font-extrabold text-navy/60 mt-3">Empezar de nuevo</button>
+    </div>
+  </div>`;
+}
+
+let filtroParte = 'Todas';
+function pTarjetas() {
+  const vis = tarjetasVisibles();
+  const lista = filtroParte === 'Todas' ? vis : vis.filter(c => c.parte === filtroParte);
+  const nHoy = deHoy().length;
+  return `${encabezado('Mis tarjetas', 'Pregúntate, no releas')}
+  ${avisoGuardado()}
+  <div class="px-4 entrar">
+    <div class="grid grid-cols-3 gap-2">
+      <div class="tarjeta p-3 text-center"><p class="font-titulo font-extrabold text-2xl leading-none">${vis.length}</p><p class="text-[11px] font-bold">tarjetas</p></div>
+      <div class="tarjeta p-3 text-center"><p class="font-titulo font-extrabold text-2xl leading-none text-turq">${sabidas()}</p><p class="text-[11px] font-bold">«La sabía»</p></div>
+      <div class="tarjeta p-3 text-center bg-dorado/15"><p class="font-titulo font-extrabold text-2xl leading-none">${nHoy}</p><p class="text-[11px] font-bold">te tocan hoy</p></div>
+    </div>
+    <div class="flex flex-col gap-2 mt-4">
+      <button data-practicar="hoy" class="btn btn-turq" ${vis.length ? '' : 'disabled'}>🃏 Practicar ${nHoy ? 'las de hoy (' + nHoy + ')' : 'ahora'}</button>
+      <div class="grid grid-cols-2 gap-2">
+        <button data-practicar="desorden" class="btn btn-borde text-sm">🔀 Modo desorden</button>
+        <button data-nueva class="btn btn-dorado text-sm">＋ Nueva tarjeta</button>
+      </div>
+    </div>
+    ${!nHoy && vis.length ? `<p class="text-sm text-center mt-2 font-bold text-turqd">¡Al día por hoy! ✨ Igual puedes practicar en modo desorden.</p>` : ''}
+
+    <div class="flex gap-2 overflow-x-auto mt-5 pb-1 -mx-4 px-4">${['Todas', ...PARTES].map(p => `<button data-filtro="${p}" class="chip whitespace-nowrap !py-1.5 ${filtroParte === p ? 'bg-turq text-white' : 'bg-white border border-borde'}">${p}</button>`).join('')}</div>
+    ${filtroParte !== 'Todas' && lista.length ? `<button data-practicar="parte" class="text-sm font-extrabold text-turqd mt-2">Practicar solo «${filtroParte}» →</button>` : ''}
+
+    <div class="flex flex-col gap-2 mt-3">
+      ${lista.length ? lista.map(c => `<div class="tarjeta p-3.5">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="chip bg-menta text-turqd">${esc(c.parte)}</span>
+          ${c.ejemplo ? '<span class="chip bg-crema border border-borde">Ejemplo</span>' : ''}
+          ${c.known === true ? '<span class="chip bg-turq text-white">La sabía</span>' : c.known === false ? '<span class="chip bg-dorado/25">Aún no</span>' : ''}
+          ${tocaHoy(c) ? '<span class="text-[11px] font-extrabold text-dorado ml-auto">Hoy</span>' : `<span class="text-[11px] font-bold text-navy/50 ml-auto">Vuelve ${c.due ? fechaCorta(c.due) : ''}</span>`}
+        </div>
+        <p class="font-extrabold mt-2 leading-snug">${esc(c.q)}</p>
+        <div class="flex gap-4 mt-2 text-sm font-extrabold">
+          <button data-editar="${c.id}" class="text-turqd">Editar</button>
+          <button data-borrar="${c.id}" class="text-navy/50">Quitar</button>
+        </div>
+      </div>`).join('') : `<div class="tarjeta p-5 text-center"><p class="text-3xl">🃏</p><p class="font-extrabold">Aún no hay tarjetas aquí</p><p class="text-sm">Crea la primera con una pregunta que te podría hacer el jurado.</p></div>`}
+    </div>
+
+    <label class="flex items-center gap-3 mt-4 font-bold text-sm"><input type="checkbox" class="w-5 h-5 accent-[#1B9C9C]" data-ver-ejemplos ${S.verEjemplos ? 'checked' : ''}> Mostrar las 15 tarjetas de la tesis de ejemplo</label>
+    <button data-imprimir="tarjetas" class="btn btn-suave w-full mt-3">🖨️ Imprimir mis tarjetas para recortar</button>
+    <div class="tarjeta p-4 mt-4 bg-white">
+      <p class="font-extrabold text-sm">💡 Cómo hacer buenas tarjetas</p>
+      <ul class="text-sm mt-1 flex flex-col gap-1">
+        <li>• Una pregunta por tarjeta, como te la haría el jurado.</li>
+        <li>• La respuesta en primera persona, completa y con tus palabras.</li>
+        <li>• Suma tarjetas de «¿por qué?»: por qué tu diseño, tu muestra, tu prueba.</li>
+      </ul>
+    </div>
+    ${recoHTML('preguntas')}
+  </div>`;
+}
+
+/* =========================================================
+   CAPAS: práctica, rutina guiada, recorrido
+   ========================================================= */
+let P = null;
+function abrirPractica(tipo) {
+  let base = tarjetasVisibles();
+  if (tipo === 'hoy') { const h = deHoy(); base = h.length ? barajar(h) : barajar(base); }
+  else if (tipo === 'parte') base = barajar(base.filter(c => c.parte === filtroParte));
+  else base = barajar(base);
+  if (!base.length) { toast('Primero crea tus tarjetas ✨'); return; }
+  P = { ids: base.map(c => c.id), i: 0, volteada: false, seg: 60, si: 0, no: 0, fin: false, capa: $('#capa').classList.contains('hidden') ? '#capa' : '#capa2' };
+  $(P.capa).classList.remove('hidden'); document.body.style.overflow = 'hidden';
+  pintarPractica(); iniciarTimerPractica();
+}
+function iniciarTimerPractica() {
+  clearInterval(P._t);
+  P._t = setInterval(() => {
+    if (!P || P.volteada || P.fin) return;
+    P.seg--; const b = $('#p-barra'), s = $('#p-seg');
+    if (b) b.style.width = (P.seg / 60 * 100) + '%';
+    if (s) s.textContent = P.seg > 0 ? P.seg + ' s' : '¡Tiempo!';
+    if (P.seg <= 0) { clearInterval(P._t); const m = $('#p-msg'); if (m) m.textContent = '⏰ Tiempo cumplido. Voltea y revisa qué te faltó.'; }
+  }, 1000);
+}
+function cerrarPractica() { if (!P) return; clearInterval(P._t); $(P.capa).classList.add('hidden'); $(P.capa).innerHTML = ''; const deRutina = P.capa === '#capa2'; P = null; if (!deRutina) document.body.style.overflow = ''; render(); }
+function pintarPractica() {
+  const cont = $(P.capa);
+  if (P.fin) {
+    marcarHecha(1, true);
+    cont.innerHTML = `<div class="max-w-xl mx-auto min-h-screen flex flex-col justify-center p-6 text-center entrar">
+      <p class="text-6xl">🎉</p><h2 class="text-3xl font-extrabold mt-2">¡Terminaste!</h2>
+      <div class="grid grid-cols-2 gap-3 mt-5">
+        <div class="tarjeta p-4"><p class="font-titulo font-extrabold text-4xl text-turq">${P.si}</p><p class="text-sm font-bold">la sabías</p></div>
+        <div class="tarjeta p-4"><p class="font-titulo font-extrabold text-4xl">${P.no}</p><p class="text-sm font-bold">vuelven mañana</p></div>
+      </div>
+      <p class="mt-5">${P.no ? 'Las que aún no sabes no son un problema: son justo tu tarea de mañana. ¿Ves? Así avanza tu memoria, poquito y seguido. ✨' : '¡Todas! Mañana te tocan menos, porque tu memoria ya las está guardando. ✨'}</p>
+      <button data-p-cerrar class="btn btn-turq mt-6">Listo</button>
+    </div>`;
+    return;
+  }
+  const c = S.cards.find(x => x.id === P.ids[P.i]);
+  cont.innerHTML = `<div class="max-w-xl mx-auto min-h-screen flex flex-col p-4">
+    <div class="flex items-center gap-3">
+      <button data-p-cerrar class="w-10 h-10 rounded-full bg-white border border-borde font-extrabold text-lg" aria-label="Cerrar">×</button>
+      <div class="flex-1"><div class="barra"><div style="width:${P.i / P.ids.length * 100}%"></div></div></div>
+      <span class="text-sm font-extrabold">${P.i + 1}/${P.ids.length}</span>
+    </div>
+    <div class="mt-4 flex items-center gap-2"><span class="chip bg-menta text-turqd">${esc(c.parte)}</span>${c.ejemplo ? '<span class="chip bg-white border border-borde">Tesis de ejemplo</span>' : ''}</div>
+    <div class="flip mt-3 ${P.volteada ? 'volteada' : ''}" id="p-flip">
+      <div class="flip-in">
+        <div class="cara bg-white border-2 border-borde shadow-md justify-center text-center">
+          <p class="text-[11px] font-extrabold uppercase tracking-wide text-dorado">El jurado te pregunta</p>
+          <p class="font-titulo font-bold text-[1.7rem] leading-tight mt-2">${esc(c.q)}</p>
+          <p class="text-sm font-bold text-turqd mt-4">Responde en voz alta 🗣️</p>
+        </div>
+        <div class="cara cara-atras bg-menta border-2 border-turq/40 shadow-md">
+          <p class="text-[11px] font-extrabold uppercase tracking-wide text-turqd">Respuesta</p>
+          <p class="text-[1.05rem] leading-relaxed mt-2 font-semibold">${esc(c.a)}</p>
+        </div>
+      </div>
+    </div>
+    ${!P.volteada ? `<div class="mt-4"><div class="barra"><div id="p-barra" style="width:${P.seg / 60 * 100}%;background:#F5A623"></div></div>
+      <p class="text-center text-sm font-extrabold mt-1" id="p-seg">${P.seg > 0 ? P.seg + ' s' : '¡Tiempo!'}</p>
+      <p class="text-center text-sm mt-1 h-5" id="p-msg">${P.seg <= 0 ? '⏰ Tiempo cumplido. Voltea y revisa qué te faltó.' : 'Primero intenta responder, aunque no estés segura o seguro.'}</p></div>` : ''}
+    <div class="mt-auto pt-5 pb-3">
+      ${!P.volteada ? `<button data-p-voltear class="btn btn-turq w-full text-lg">Ya respondí, voltear ↻</button>` :
+      `<p class="text-center text-sm font-bold mb-2">¿Cómo te fue?</p><div class="grid grid-cols-2 gap-3">
+        <button data-p-resp="0" class="btn btn-borde text-lg">🔁 Aún no</button>
+        <button data-p-resp="1" class="btn btn-turq text-lg">✅ La sabía</button></div>`}
+    </div>
+  </div>`;
+}
+
+/* Rutina guiada */
+let R = null;
+function abrirRutina() {
+  R = { paso: 0, seg: RUTINA[0].min * 60, on: false };
+  $('#capa').classList.remove('hidden'); document.body.style.overflow = 'hidden';
+  pintarRutina();
+}
+function cerrarRutina() { if (!R) return; clearInterval(R._t); R = null; $('#capa').classList.add('hidden'); $('#capa').innerHTML = ''; document.body.style.overflow = ''; render(); }
+function extraRutina(i) {
+  if (i === 0) {
+    const frases = [0, 1, 2, 3, 4].map(k => ex('t4f' + k)).filter(Boolean);
+    const con = ['Vi que', 'Por eso me pregunté', 'Para responder, hice', 'Encontré', 'Y por eso concluyo'];
+    const casa = LUGARES.map((l, k) => ({ e: l[0], lug: ex('t6l' + k) || l[1], p: ex('t6p' + k) })).filter(x => x.p);
+    return `${casa.length ? `<div class="tarjeta p-3 mt-3 text-left"><p class="text-xs font-extrabold text-turqd mb-1">TU CASA</p>${casa.map(x => `<p class="text-sm">${x.e} <b>${esc(x.lug)}</b> → ${esc(x.p)}</p>`).join('')}</div>` :
+      `<p class="text-sm mt-3"><button data-ir-capa="tecnica/6" class="underline font-bold">Arma tu casa de la tesis</button> para recorrerla aquí.</p>`}
+      ${frases.length ? `<details class="tarjeta p-3 mt-2 text-left"><summary class="text-sm font-extrabold text-turqd">Si te trabas, mira tu historia ▾</summary><p class="text-sm mt-2">${[0, 1, 2, 3, 4].map(k => ex('t4f' + k) ? con[k] + ' ' + esc(ex('t4f' + k)) + '.' : '').join(' ')}</p></details>` : ''}`;
+  }
+  if (i === 1) return `<button data-practicar="${deHoy().length ? 'hoy' : 'desorden'}" class="btn btn-dorado w-full mt-3">🃏 Abrir mis tarjetas</button><p class="text-xs mt-1">El cronómetro de la rutina sigue corriendo.</p>`;
+  if (i === 2) {
+    const vis = tarjetasVisibles();
+    const dif = vis.filter(c => c.known === false).sort((a, b) => (b.last || '').localeCompare(a.last || ''))[0] || vis.find(c => !c.known) || vis[0];
+    return dif ? `<div class="tarjeta p-4 mt-3 text-left"><p class="text-xs font-extrabold text-dorado">TU TARJETA MÁS DIFÍCIL</p><p class="font-extrabold mt-1">${esc(dif.q)}</p>
+      <p class="text-sm mt-2">1) Explícala como a un niño de 12 años. 2) Pregúntale «¿por qué?». 3) A tu respuesta, otra vez «¿y por qué?».</p></div>` : '';
+  }
+  if (i === 3) return `<div class="mt-3 text-left">${bloqueCifras()}</div><div class="tarjeta p-3 mt-2 text-left">${esquemaHTML() || '<p class="text-sm">Aún no tienes tu esquema. <button data-ir-capa="tecnica/8" class="underline font-bold">Armarlo</button></p>'}</div>`;
+  return '';
+}
+function pintarRutina() {
+  const c = $('#capa');
+  if (R.paso >= RUTINA.length) {
+    clearInterval(R._t);
+    c.innerHTML = `<div class="max-w-xl mx-auto min-h-screen flex flex-col justify-center p-6 text-center entrar">
+      <p class="text-6xl">🌙</p><h2 class="text-3xl font-extrabold mt-2">¡Rutina de hoy, lista!</h2>
+      <p class="mt-3">20 minutos que valen más que horas releyendo. Ahora toca lo último: <b>dormir de 7 a 8 horas</b>${S.dormir ? ', desde las <b>' + esc(S.dormir) + '</b>' : ''}, para que tu cerebro guarde lo que practicaste. ✨</p>
+      <button data-r-cerrar class="btn btn-turq mt-6">Terminar</button>
+    </div>`;
+    return;
+  }
+  const b = RUTINA[R.paso], total = b.min * 60;
+  c.innerHTML = `<div class="max-w-xl mx-auto min-h-screen flex flex-col p-4">
+    <div class="flex items-center gap-3">
+      <button data-r-cerrar class="w-10 h-10 rounded-full bg-white border border-borde font-extrabold text-lg" aria-label="Cerrar">×</button>
+      <div class="flex-1 flex gap-1">${RUTINA.map((x, k) => `<span class="h-2 flex-1 rounded-full ${k < R.paso ? 'bg-turq' : k === R.paso ? 'bg-dorado' : 'bg-borde'}"></span>`).join('')}</div>
+    </div>
+    <div class="text-center mt-6 entrar">
+      <p class="text-xs font-extrabold text-turqd">Paso ${R.paso + 1} de 4 · Minutos ${b.rango}</p>
+      <h2 class="text-[1.7rem] font-extrabold leading-tight mt-1">${b.t}</h2>
+      <p class="mt-1">${b.d}</p>
+      <p class="mt-2 flex gap-1 justify-center">${b.tec.map(n => `<span class="chip bg-menta text-turqd">${TECNICAS[n - 1].icono} ${TECNICAS[n - 1].nombre}</span>`).join('')}</p>
+      <p id="r-seg" class="font-titulo font-extrabold text-6xl mt-4">${mmss(R.seg)}</p>
+      <div class="barra mt-2"><div id="r-barra" style="width:${(1 - R.seg / total) * 100}%"></div></div>
+      ${extraRutina(R.paso)}
+    </div>
+    <div class="mt-auto pt-6 pb-3 grid grid-cols-2 gap-3">
+      <button data-r-toggle class="btn btn-borde">${R.on ? 'Pausar' : (R.seg < total ? 'Seguir' : 'Iniciar')}</button>
+      <button data-r-sig class="btn btn-turq">${R.paso < RUTINA.length - 1 ? 'Siguiente →' : 'Terminar ✓'}</button>
+    </div>
+  </div>`;
+}
+function tickRutina() {
+  clearInterval(R._t);
+  R._t = setInterval(() => {
+    if (!R || !R.on) return;
+    R.seg--;
+    const total = RUTINA[R.paso].min * 60;
+    const s = $('#r-seg'), br = $('#r-barra');
+    if (s) s.textContent = mmss(R.seg); if (br) br.style.width = ((1 - R.seg / total) * 100) + '%';
+    if (R.seg <= 0) { R.on = false; clearInterval(R._t); if (s) s.textContent = '¡Listo!'; toast('¡Tiempo! Pasa al siguiente paso ✨'); try { navigator.vibrate && navigator.vibrate(300); } catch (e) {} }
+  }, 1000);
+}
+
+/* Recorrido por la casa */
+let REC = null;
+function abrirRecorrido() {
+  REC = 0; $('#capa').classList.remove('hidden'); document.body.style.overflow = 'hidden'; pintarRecorrido();
+}
+function pintarRecorrido() {
+  const l = LUGARES[REC];
+  const lug = ex('t6l' + REC) || l[1], parte = ex('t6p' + REC) || l[2], img = ex('t6i' + REC) || l[3];
+  $('#capa').innerHTML = `<div class="max-w-xl mx-auto min-h-screen flex flex-col p-5">
+    <div class="flex items-center gap-3"><button data-rec-cerrar class="w-10 h-10 rounded-full bg-white border border-borde font-extrabold text-lg">×</button>
+      <div class="flex-1 flex gap-1">${LUGARES.map((x, k) => `<span class="h-2 flex-1 rounded-full ${k <= REC ? 'bg-turq' : 'bg-borde'}"></span>`).join('')}</div></div>
+    <div class="flex-1 flex flex-col justify-center text-center entrar" key="${REC}">
+      <p class="text-8xl">${l[0]}</p>
+      <p class="text-sm font-extrabold text-turqd mt-3">Lugar ${REC + 1} de 7</p>
+      <h2 class="text-4xl font-extrabold">${esc(lug)}</h2>
+      <div class="tarjeta p-5 mt-5">
+        <p class="text-xs font-extrabold text-dorado">AQUÍ DEJASTE</p>
+        <p class="font-titulo font-bold text-2xl">${esc(parte)}</p>
+        <p class="mt-1">🖼️ ${esc(img)}</p>
+      </div>
+      <p class="text-sm mt-4">Cierra los ojos, imagina que estás ahí y cuenta esta parte en voz alta.</p>
+    </div>
+    <div class="grid grid-cols-2 gap-3 pb-3">
+      <button data-rec="-1" class="btn btn-borde" ${REC === 0 ? 'disabled style="opacity:.4"' : ''}>← Atrás</button>
+      <button data-rec="1" class="btn btn-turq">${REC < 6 ? 'Caminar →' : 'Terminar ✓'}</button>
+    </div>
+  </div>`;
+}
+
+/* Cronómetro técnica 9 */
+const crono = { seg: 0, on: false, t: null };
+function tickCrono() {
+  const meta = Number(ex('t9meta', '15')) || 15, el = $('#crono'), br = $('#crono-barra'), msg = $('#crono-msg');
+  if (el) el.textContent = mmss(crono.seg);
+  if (br) { br.style.width = Math.min(100, crono.seg / (meta * 60) * 100) + '%'; br.style.background = crono.seg > meta * 60 ? '#F5A623' : '#1B9C9C'; }
+  if (msg) { const rest = meta * 60 - crono.seg; msg.textContent = !crono.seg ? '' : rest > 60 ? 'Te quedan ' + Math.ceil(rest / 60) + ' min' : rest > 0 ? 'Último minuto: ve cerrando ✨' : 'Pasaste tu tiempo: ajusta tu exposición'; }
+}
+
+/* =========================================================
+   VENTANAS (modal)
+   ========================================================= */
+function modal(html) { const m = $('#modal'); m.innerHTML = `<div class="bg-crema w-full max-w-md rounded-3xl p-5 entrar max-h-[90vh] overflow-y-auto">${html}</div>`; m.classList.remove('hidden'); }
+function cerrarModal() { $('#modal').classList.add('hidden'); $('#modal').innerHTML = ''; }
+function editarTarjeta(id) {
+  const c = id ? S.cards.find(x => x.id === id) : { parte: filtroParte !== 'Todas' ? filtroParte : PARTES[0], q: '', a: '' };
+  modal(`<h3 class="text-2xl font-extrabold">${id ? 'Editar tarjeta' : 'Nueva tarjeta'}</h3>
+    <label class="block mt-3 text-sm font-extrabold">Parte de tu tesis
+      <select id="m-parte" class="campo mt-1">${PARTES.map(p => `<option ${p === c.parte ? 'selected' : ''}>${p}</option>`).join('')}</select></label>
+    <label class="block mt-3 text-sm font-extrabold">Pregunta (como te la haría el jurado)
+      <textarea id="m-q" class="campo mt-1" rows="2" placeholder="Ej.: ¿Por qué elegiste ese diseño?">${esc(c.q)}</textarea></label>
+    <label class="block mt-3 text-sm font-extrabold">Tu respuesta (en primera persona, completa)
+      <textarea id="m-a" class="campo mt-1" rows="5" placeholder="Ej.: Elegí un diseño no experimental porque…">${esc(c.a)}</textarea></label>
+    <div class="grid grid-cols-2 gap-3 mt-4">
+      <button data-m-cerrar class="btn btn-borde">Cancelar</button>
+      <button data-m-guardar="${id || ''}" class="btn btn-turq">Guardar</button>
+    </div>`);
+  setTimeout(() => $('#m-q') && $('#m-q').focus(), 50);
+}
+function confirmar(texto, boton, accion) {
+  modal(`<p class="text-lg font-extrabold">${texto}</p>
+    <div class="grid grid-cols-2 gap-3 mt-4"><button data-m-cerrar class="btn btn-borde">Cancelar</button><button data-m-ok class="btn btn-turq">${boton}</button></div>`);
+  confirmar._f = accion;
+}
+
+/* =========================================================
+   IMPRIMIR
+   ========================================================= */
+function imprimir(tipo) {
+  const pa = $('#print-area');
+  if (tipo === 'tarjetas') {
+    const vis = tarjetasVisibles();
+    if (!vis.length) { toast('Aún no tienes tarjetas'); return; }
+    pa.innerHTML = `<div style="font-family:Nunito,sans-serif;color:#16324F">
+      <h1 style="font-family:'Baloo 2';font-size:22px;margin:0">Mis tarjetas · Las mejores técnicas para recordar tu tesis</h1>
+      <p style="font-size:12px;margin:2px 0 10px">Recorta por la línea punteada y dobla por la mitad: pregunta adelante, respuesta atrás.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">${vis.map(c => `<div class="corte" style="border:1.5px dashed #9aa9b6;border-radius:10px;padding:10px;font-size:12px">
+        <div style="font-size:10px;font-weight:800;color:#127373">${esc(c.parte)}</div>
+        <div style="font-family:'Baloo 2';font-weight:700;font-size:15px;line-height:1.15;min-height:48px">${esc(c.q)}</div>
+        <div style="border-top:1px dashed #EED9AE;margin:6px 0;font-size:9px;color:#9aa9b6;text-align:center">doblar aquí</div>
+        <div style="line-height:1.35">${esc(c.a)}</div></div>`).join('')}</div></div>`;
+  } else {
+    pa.innerHTML = `<div style="font-family:Nunito,sans-serif;color:#16324F">
+      <h1 style="font-family:'Baloo 2';font-size:26px;margin:0">🏠 Mi casa de la tesis</h1>
+      <p style="font-size:13px;margin:2px 0 14px">Recorre tu casa y cuenta cada parte en voz alta.</p>
+      ${LUGARES.map((l, i) => `<div class="corte" style="display:flex;gap:14px;align-items:center;border:1.5px solid #EED9AE;border-radius:14px;padding:12px;margin-bottom:10px">
+        <div style="font-size:34px">${l[0]}</div>
+        <div><div style="font-size:11px;font-weight:800;color:#127373">LUGAR ${i + 1}: ${esc(ex('t6l' + i) || l[1])}</div>
+        <div style="font-family:'Baloo 2';font-weight:700;font-size:18px">${esc(ex('t6p' + i) || '______________________')}</div>
+        <div style="font-size:13px">Imagen: ${esc(ex('t6i' + i) || '______________________')}</div></div></div>`).join('')}</div>`;
+  }
+  setTimeout(() => { try { window.print(); } catch (e) { toast('Abre la guía en tu navegador para imprimir'); } }, 150);
+}
+
+/* =========================================================
+   RUTEO Y RENDER
+   ========================================================= */
+function ruta() { return (location.hash || '').replace(/^#\/?/, '').replace(/^tecnica-/, 'tecnica/'); }
+function ir(r) { if (ruta() === r) render(); else location.hash = '#' + r.replace('/', '-'); }
+function render() {
+  let r = ruta();
+  if (!r) r = S.test ? 'tecnicas' : 'inicio';
+  const app = $('#app');
+  let html;
+  if (r === 'inicio') html = pInicio();
+  else if (r === 'test') html = pTest();
+  else if (r === 'resultado') html = pResultado();
+  else if (r.startsWith('tecnica/')) html = pTecnica(Number(r.split('/')[1]));
+  else if (r === 'rutina') html = pRutina();
+  else if (r === 'tarjetas') html = pTarjetas();
+  else html = pTecnicas();
+  app.innerHTML = html + botonWhatsapp();
+  const conMenu = !['inicio', 'test'].includes(r);
+  $('#menu').classList.toggle('hidden', !conMenu);
+  $$('.nav-btn').forEach(b => {
+    const act = r === b.dataset.ir || (b.dataset.ir === 'tecnicas' && (r.startsWith('tecnica') || r === 'resultado'));
+    b.classList.toggle('text-turq', act); b.classList.toggle('text-navy/60', !act);
+  });
+  if (r.startsWith('tecnica/') && Number(r.split('/')[1]) === 9) tickCrono();
+}
+let ultimaRuta = '';
+window.addEventListener('hashchange', () => {
+  const r = ruta();
+  if (r !== 'tecnica/9' && crono.on) { crono.on = false; clearInterval(crono.t); }
+  render();
+  if (r !== ultimaRuta) window.scrollTo(0, 0);
+  ultimaRuta = r;
+});
+
+/* =========================================================
+   EVENTOS
+   ========================================================= */
+document.addEventListener('click', e => {
+  const el = e.target.closest('button, a, [data-ir]'); if (!el) return;
+  const d = el.dataset;
+
+  if (d.ir) { ir(d.ir); return; }
+  if (d.irCapa) { if (R) cerrarRutina(); ir(d.irCapa); return; }
+
+  // Test
+  if (d.resp !== undefined) {
+    testResp[testPaso] = Number(d.resp);
+    el.classList.add('sel');
+    setTimeout(() => {
+      if (testPaso < TEST.length - 1) { testPaso++; render(); window.scrollTo(0, 0); }
+      else { S.test = Object.assign({ resp: testResp.slice() }, calcularTop(testResp)); guardar(); testPaso = 0; ir('resultado'); }
+    }, 220);
+    return;
+  }
+  if ('testAtras' in d) { testPaso = Math.max(0, testPaso - 1); render(); return; }
+  if ('rehacerTest' in d) { testPaso = 0; testResp = []; ir('test'); return; }
+
+  // Técnicas
+  if (d.hecha) { const n = Number(d.hecha); S.done[n] = !S.done[n]; guardar(); if (S.done[n]) toast('¡Técnica ' + n + ' practicada! ✨'); render(); return; }
+  if (d.cerrarReco) { S.dismissed[d.cerrarReco] = true; guardar(); const c = el.closest('[data-reco]'); c && c.remove(); return; }
+  if ('verHistoria' in d) {
+    const con = ['Vi que', 'Por eso me pregunté', 'Para responder, hice', 'Encontré', 'Y por eso concluyo'];
+    const fr = [0, 1, 2, 3, 4].map(k => ex('t4f' + k).trim().replace(/\.$/, ''));
+    const box = $('#historia');
+    if (fr.filter(Boolean).length < 5) { box.innerHTML = `<p class="text-sm font-bold">Completa las 5 frases para ver tu historia completa. Te faltan ${5 - fr.filter(Boolean).length}. ✨</p>`; return; }
+    box.innerHTML = `<div class="rounded-2xl bg-navy text-white p-4 leading-relaxed entrar"><p class="text-xs font-bold opacity-80 mb-1">MI HISTORIA</p>${fr.map((f, k) => `<b class="text-dorado">${con[k]}</b> ${esc(f)}.`).join(' ')}</div>`;
+    marcarHecha(4); return;
+  }
+  if (d.icono !== undefined) { S.ex['t8i' + d.icono] = d.val; guardar(); $$(`[data-icono="${d.icono}"]`).forEach(b => b.classList.toggle('sel', b.dataset.val === d.val)); $('#esquema').innerHTML = esquemaHTML(); return; }
+  if (d.crono) {
+    if (d.crono === 'toggle') {
+      crono.on = !crono.on; el.textContent = crono.on ? 'Pausar' : 'Iniciar';
+      clearInterval(crono.t); if (crono.on) crono.t = setInterval(() => { crono.seg++; tickCrono(); }, 1000);
+    } else { crono.on = false; clearInterval(crono.t); crono.seg = 0; tickCrono(); const t = $('[data-crono="toggle"]'); if (t) t.textContent = 'Iniciar'; }
+    return;
+  }
+  if ('recorrido' in d) { marcarHecha(6, true); abrirRecorrido(); return; }
+  if (d.rec) { const nx = REC + Number(d.rec); if (nx > 6) { REC = null; $('#capa').classList.add('hidden'); document.body.style.overflow = ''; toast('¡Recorrido completo! ✨'); render(); return; } REC = Math.max(0, nx); pintarRecorrido(); return; }
+  if ('recCerrar' in d) { REC = null; $('#capa').classList.add('hidden'); document.body.style.overflow = ''; render(); return; }
+  if (d.imprimir) { imprimir(d.imprimir); return; }
+
+  // Tarjetas
+  if (d.practicar) { abrirPractica(d.practicar); return; }
+  if ('pCerrar' in d) { cerrarPractica(); return; }
+  if ('pVoltear' in d) { P.volteada = true; clearInterval(P._t); pintarPractica(); return; }
+  if (d.pResp !== undefined) {
+    const c = S.cards.find(x => x.id === P.ids[P.i]); const si = d.pResp === '1';
+    responder(c, si); si ? P.si++ : P.no++; marcarHecha(1, true);
+    P.i++; P.volteada = false; P.seg = 60;
+    if (P.i >= P.ids.length) P.fin = true;
+    pintarPractica(); if (!P.fin) iniciarTimerPractica(); return;
+  }
+  if (d.filtro) { filtroParte = d.filtro; render(); return; }
+  if ('nueva' in d) { editarTarjeta(null); return; }
+  if (d.editar) { editarTarjeta(d.editar); return; }
+  if (d.borrar) { const id = d.borrar; confirmar('¿Quitar esta tarjeta?', 'Quitar', () => { S.cards = S.cards.filter(c => c.id !== id); guardar(); render(); }); return; }
+
+  // Modal
+  if ('mCerrar' in d) { cerrarModal(); return; }
+  if ('mOk' in d) { const f = confirmar._f; cerrarModal(); f && f(); return; }
+  if (d.mGuardar !== undefined) {
+    const q = $('#m-q').value.trim(), a = $('#m-a').value.trim(), parte = $('#m-parte').value;
+    if (!q || !a) { toast('Escribe la pregunta y tu respuesta ✨'); return; }
+    if (d.mGuardar) { const c = S.cards.find(x => x.id === d.mGuardar); Object.assign(c, { q, a, parte }); }
+    else S.cards.push({ id: 'u' + Date.now(), parte, q, a, ejemplo: false, step: 0, due: '', last: '', known: null });
+    guardar(); cerrarModal(); toast('Tarjeta guardada ✨'); render(); return;
+  }
+
+  // Rutina
+  if ('rutinaGuiada' in d) { abrirRutina(); return; }
+  if ('rToggle' in d) { R.on = !R.on; if (R.on) { if (R.seg <= 0) R.seg = RUTINA[R.paso].min * 60; tickRutina(); } el.textContent = R.on ? 'Pausar' : 'Seguir'; return; }
+  if ('rSig' in d) { R.paso++; if (R.paso < RUTINA.length) { R.seg = RUTINA[R.paso].min * 60; R.on = true; tickRutina(); } pintarRutina(); return; }
+  if ('rCerrar' in d) { cerrarRutina(); return; }
+  if ('calTodo' in d) { verTodoCal = !verTodoCal; $('#cal').innerHTML = calendarioHTML(); return; }
+  if ('reiniciar' in d) { confirmar('¿Empezar de nuevo? Se borrará tu test, tus ejercicios y tus tarjetas de este navegador.', 'Sí, empezar', () => { S = nuevoEstado(); guardar(); testPaso = 0; testResp = []; ir('inicio'); toast('Listo, empezamos de nuevo ✨'); }); return; }
+});
+
+document.addEventListener('input', e => {
+  const el = e.target, d = el.dataset;
+  if (d.ex) {
+    S.ex[d.ex] = el.value; guardar();
+    if (d.vivo === 't3') { const i = d.ex.slice(-1); const det = $('#det' + i); if (det && d.ex.startsWith('t3e')) det.innerHTML = detector(el.value); if (el.value.trim().length > 20) marcarHecha(3, true); }
+    if (d.vivo === 't5') { $('#bloque-cifras').innerHTML = bloqueCifras(); marcarHecha(5, true); }
+    if (d.vivo === 't8') { $('#esquema').innerHTML = esquemaHTML(); }
+    if (d.ex.startsWith('t6')) marcarHecha(6, true);
+    if (d.ex.startsWith('t7') && el.value.trim().length > 10) marcarHecha(7, true);
+    if (d.ex.startsWith('t8')) marcarHecha(8, true);
+    if (d.ex === 't9meta') tickCrono();
+  }
+});
+document.addEventListener('change', e => {
+  const el = e.target, d = el.dataset;
+  if ('fecha' in d) {
+    S.fecha = el.value; guardar(); marcarHecha(2, true);
+    $$('#plan-resumen').forEach(x => x.innerHTML = planResumen());
+    const cal = $('#cal'); if (cal) cal.innerHTML = calendarioHTML();
+  }
+  if (d.check !== undefined) { S.ex['t9c' + d.check] = el.checked; guardar(); marcarHecha(9, true); }
+  if ('dormir' in d) { S.dormir = el.value; guardar(); $('#dormir-msg').innerHTML = dormirMsg(); marcarHecha(10, true); }
+  if ('verEjemplos' in d) { S.verEjemplos = el.checked; guardar(); render(); }
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { if (!$('#modal').classList.contains('hidden')) cerrarModal(); else if (P) cerrarPractica(); }
+  if (P && !P.fin && (e.key === ' ' || e.key === 'Enter') && !P.volteada && e.target === document.body) { e.preventDefault(); P.volteada = true; clearInterval(P._t); pintarPractica(); }
+});
+$('#modal').addEventListener('click', e => { if (e.target.id === 'modal') cerrarModal(); });
+
+/* Inicio */
+ultimaRuta = ruta();
+render();
+</script>
+</body>
+</html>
